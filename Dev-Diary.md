@@ -1,3 +1,3 @@
 Dev Diary for Tiny-Metro
 ***
-[Dev Diary : Design #1](https://github.com/cstrnull00)
+[Dev Diary : Design #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Design-%231)
