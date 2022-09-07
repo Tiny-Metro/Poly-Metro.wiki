@@ -8,4 +8,3 @@
 * [ruru14](https://github.com/ruru14)
 # Date
  YYYY.MM.DD
-
