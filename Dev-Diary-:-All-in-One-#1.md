@@ -3,7 +3,14 @@
 - 가능한 개발 요소 특정 및 역할분담
 
 # In Progress
-
+- Camera + GameSpeed(float)
+  - [AzureSoda](https://github.com/AzureSoda)
+- UI
+  - [KimDa99](https://github.com/KimDa99)
+- SaveSystem
+  - [yoon-H](https://github.com/yoon-H)
+- StationManager
+  - [ruru14](https://github.com/ruru14)
 
 ***
 # Participants
