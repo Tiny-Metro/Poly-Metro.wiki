@@ -1,5 +1,8 @@
 Dev Diary for Tiny-Metro
 ***
+## All in One
+[Dev Diary : All in One #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%231)
+
 ## Design
 [Dev Diary : Design #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Design-%231)
 
