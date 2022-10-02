@@ -9,7 +9,7 @@
   - [ruru14](https://github.com/ruru14) : Manager 클래스 추상화
   - [AzureSoda](https://github.com/AzureSoda) : 카메라 이동 샘플 구현
   - [KimDa99](https://github.com/KimDa99) : 게임 내 UI연출 구체화 및 시안 작성
-  - [yoon-H](https://github.com/yoon-H) : Visual Studio에서 발생하는 UE Error 해결중
+  - [yoon-H](https://github.com/yoon-H) : Data Save 기능 추상화 / Visual Studio에서 발생하는 UE Error 해결중
 
 - 컨벤션 설정
   - 변수는 카멜 및 헝가리안 표기법 사용
@@ -62,6 +62,7 @@
 - [ruru14](https://github.com/ruru14) : GridGenerator 마이그레이션
 - [AzureSoda](https://github.com/AzureSoda) : 카메라 이동 구현, Android 환경 설정
 - [KimDa99](https://github.com/KimDa99) : 인게임 HUD, 팝업창 정리, Make An Object Follow A Spline Path
+  - [Sample URL](https://www.youtube.com/watch?v=-V6D5WtemMI)
 - [yoon-H](https://github.com/yoon-H) : Visual Studio 환경 안정화
 
 
