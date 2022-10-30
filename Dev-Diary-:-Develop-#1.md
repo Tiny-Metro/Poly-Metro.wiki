@@ -12,7 +12,7 @@
   - 멤버 변수에 std::map<FString, UObject> 형식의 변수를 추가하면 변수 추가 이슈가 해결될 것이라 판단
   - 저장될 객체를 UObject를 상속하는 클래스로 구현할 경우, map 관련 연산으로 저장 가능
   - UObject가 아닌 자료형 (int, FString 등)의 경우 추가 변수 std::map<FString, {value}>를 생성하고, 저장 시 데이터 형식 검증으로 해결 가능할 것이라 판단
-- 결론적으로 SaveGame 클래스의 변수 추가 이슈를 해결해보기로 함
+- **결론적으로 SaveGame 클래스의 변수 추가 이슈를 해결해보기로 함**
 
 # TODO
 - SaveGame 클래스에 std::map<FString, UObject> 형식의 변수를 추가하여 저장이 가능한지 검증
