@@ -9,6 +9,7 @@
     - 역 생성 휴리스틱 알고리즘 구체화
     - 역 종류별 생성 확률 조정, 승객 생성 확률 조정
   - [ruru14](https://github.com/ruru14) : 역 생성 구현 (추가: 승객 생성 구현, 불만도 시스템 구현)
+  - [KimDa99](https://github.com/KimDa99) : Game Over 화면 구현
 
 ***
 # Participants
@@ -18,4 +19,4 @@
 * [AzureSoda](https://github.com/AzureSoda)
 * [KimDa99](https://github.com/KimDa99)
 # Date
- YYYY.MM.DD
+ 2022.11.06
