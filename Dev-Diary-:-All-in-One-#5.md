@@ -1,6 +1,6 @@
 # Contents
-* 진행 상황 보고
-* 차주 계획 보고
+* 진행 상황 보고 및 차주 계획 보고
+* 개인 개발 내역 보고 및 피드백
 # In Progress
 - 진행 상황
   - [ruru14](https://github.com/ruru14) : Grid 블루프린트 -> C++로 구현
