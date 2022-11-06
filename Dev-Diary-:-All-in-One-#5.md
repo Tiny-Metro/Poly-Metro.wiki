@@ -3,7 +3,7 @@
 * 개인 개발 내역 보고 및 피드백
 # In Progress
 - 진행 상황
-  - [ruru14](https://github.com/ruru14) : Grid 블루프린트 -> C++로 구현
+  - [ruru14](https://github.com/ruru14) : GridGenerator C++ 컨버팅
 - 차주 계획
   - [cstrnull00](https://github.com/cstrnull00) & [seong0929](https://github.com/seong0929) : 역을 생성하는 휴리스틱 알고리즘 전달, 역 종류별 생성 확률 조정, 승객 생성 확률 조정
   - [ruru14](https://github.com/ruru14) : 역 생성 구현 (추가: 승객 생성 구현, 불만도 시스템 구현)
