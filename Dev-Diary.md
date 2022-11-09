@@ -10,6 +10,7 @@ Dev Diary for Tiny-Metro
 ## Design
 - [Dev Diary : Design #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Design-%231)
 - [Dev Diary : Design #2](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Design-%232)
+- [Dev Diary : Design #2](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Design-%233)
 
 ## Develop
 - [Dev Diary : Develop #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Develop-%231)
