@@ -3,17 +3,15 @@
 * 개인 개발 내역 보고 및 피드백
 # In Progress
 - 진행 상황
-  - [ruru14](https://github.com/ruru14) : GridGenerator C++ 컨버팅
+  - [AzureSoda](https://github.com/AzureSoda) : 카메라 액터 전환 방법 탐색, 모바일 컨버팅 관련 정보 탐색
+  - [KimDa99](https://github.com/KimDa99) : Game Over 및 UI 조정
 - 차주 계획
-  - [cstrnull00](https://github.com/cstrnull00) & [seong0929](https://github.com/seong0929)
-  - [ruru14](https://github.com/ruru14) : 역 생성 구현 (추가: 승객 생성 구현, 불만도 시스템 구현)
-  - [KimDa99](https://github.com/KimDa99) : Game Over 화면 구현
+  - [KimDa99](https://github.com/KimDa99) : 역 연결 메커니즘 구현
 
 ***
 # Participants
 * [cstrnull00](https://github.com/cstrnull00)
 * [seong0929](https://github.com/seong0929)
-* [ruru14](https://github.com/ruru14)
 * [AzureSoda](https://github.com/AzureSoda)
 * [KimDa99](https://github.com/KimDa99)
 * [yoon-H](https://github.com/yoon-H)
