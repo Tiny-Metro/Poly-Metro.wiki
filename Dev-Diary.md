@@ -1,5 +1,8 @@
 Dev Diary for Tiny-Metro
 ***
+## Development Proposal
+- [Google docs](https://docs.google.com/presentation/d/1XKSd85Z9gB3pXLwdHzPkqFwK05kQRMT1L65cugYCHSo/edit#slide=id.p)
+
 ## All in One
 - [Dev Diary : All in One #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%231)
 - [Dev Diary : All in One #2](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%232)
