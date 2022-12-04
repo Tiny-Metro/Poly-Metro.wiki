@@ -6,7 +6,7 @@
 * 진행 상황
   * [ruru14](https://github.com/ruru14) : 승객 생성 및 관련 정보 시각화 / 게임 오버 접근 구현
   * [AzureSoda](https://github.com/AzureSoda) : 카메라 이동 및 Zoom 기능 최적화
-  * [KimDa99](https://github.com/KimDa99) : 역 애셋 제작
+  * [KimDa99](https://github.com/KimDa99) : 역 에셋 제작
   * [yoon-H](https://github.com/yoon-H) : 저장 시스템 구체화
 
 # TODO
