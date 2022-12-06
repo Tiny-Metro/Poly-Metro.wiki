@@ -24,6 +24,13 @@
   }
   ```
 
+- 예외 : HUD등 변수명을 강제하는 상황에서는 카멜 표기법 사용
+  ```
+  btnSomething
+  imgSomething
+  // etc
+  ```
+
 - ~~매크로 및 enum은 대문자와 언더바(_) 사용~~
   ```
   #define THIS_IS_MACRO 1234;
