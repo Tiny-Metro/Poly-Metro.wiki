@@ -24,3 +24,6 @@ Dev Diary for Tiny-Metro
 - [Dev Diary : Develop #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Develop-%231)
 
 ## Document
+- [Document: 게임화면](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1)
+- [Document: 인게임]
+- [Document: 이벤트]
