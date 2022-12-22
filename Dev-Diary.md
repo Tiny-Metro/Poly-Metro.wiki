@@ -25,5 +25,5 @@ Dev Diary for Tiny-Metro
 
 ## Document
 - [Document: 게임화면](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1)
-- [Document: 인게임]
+- [Document: 인게임](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B8%EA%B2%8C%EC%9E%84)
 - [Document: 이벤트]
