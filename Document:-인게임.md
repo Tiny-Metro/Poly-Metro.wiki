@@ -70,4 +70,3 @@
 ![image](https://user-images.githubusercontent.com/50050003/209111285-10b2d1c2-df31-4384-9508-5b0a416cc7db.png)
 
 * [카메라 기능](https://github.com/Tiny-Metro/Tiny-Metro/discussions/16): 줌인, 줌아웃, 상하좌우 이동, 기울어서 보기
-![image](https://user-images.githubusercontent.com/50050003/209111353-84a4aeda-ae4a-4d3e-9a6b-009a62d39e1d.png)
