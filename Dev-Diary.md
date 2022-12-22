@@ -22,3 +22,5 @@ Dev Diary for Tiny-Metro
 
 ## Develop
 - [Dev Diary : Develop #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Develop-%231)
+
+## Document
