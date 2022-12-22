@@ -67,4 +67,6 @@
 ***
 # 그 외
 * low-polygon스타일
+![image](https://user-images.githubusercontent.com/50050003/209111285-10b2d1c2-df31-4384-9508-5b0a416cc7db.png)
+
 * [카메라 기능](https://github.com/Tiny-Metro/Tiny-Metro/discussions/16): 줌인, 줌아웃, 상하좌우 이동, 기울어서 보기
