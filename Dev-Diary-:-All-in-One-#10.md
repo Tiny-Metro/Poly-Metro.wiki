@@ -8,7 +8,7 @@
   * [AzureSoda](https://github.com/AzureSoda) : 카메라 이동 구현 + 카메라 줌인 예정
   * [KimDa99](https://github.com/KimDa99) : 노선 연결 개발 진행 중 + 담주 완료 예정
   * [yoon-H](https://github.com/yoon-H) : develop에 올라온 내용은 전부 저장이 가능하도록 구현
-  * 기획팀 문서 정리
+  * 기획팀: 문서 정리
 
 # TODO
   * 문서의 수치 내용 정리
