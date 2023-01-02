@@ -41,7 +41,7 @@
 * 새로운 이벤트가 등장 시 "이벤트"에 헤드라인이 뜬다.
 
 * 이외에 인게임 관련 정보는 "Document: 인게임"을 참고 바란다.
-* "은행", "상점", "정책", "이벤트" 관련 정보는 "Document: 이벤트"를 참고 바란다.
+* "은행", "상점", "정책", "이벤트" 관련 정보는 "[Document: 이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B4%EB%B2%A4%ED%8A%B8)"를 참고 바란다.
 
 ![image](https://user-images.githubusercontent.com/50050003/209110956-50081404-5fc5-47e1-9ec1-1d6c6f899792.png)
 
