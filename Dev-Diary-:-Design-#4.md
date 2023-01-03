@@ -22,4 +22,4 @@
 
 * 열차
 
-* 노선 폭 Scale 1.0, Approx Size
+* 노선 폭 Scale 1.0, Approx Size 100
