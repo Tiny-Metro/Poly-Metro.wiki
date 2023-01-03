@@ -23,5 +23,7 @@
 * 열차
 
 * 노선 폭 Approx Size z * 100 * 20 (z는 노선의 길이)
-
+  * Long ver
+![image](https://user-images.githubusercontent.com/50050003/210350199-733d5128-be35-4cf6-a634-2f1768335a47.png)
+  * Short ver
 ![image](https://user-images.githubusercontent.com/50050003/210349479-118377b1-92dc-4134-81b1-0231f729cf0d.png)
