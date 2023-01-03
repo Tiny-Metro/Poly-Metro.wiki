@@ -22,6 +22,6 @@
 
 * 열차
 
-* 노선 폭 Approx Size y값 100 (z는 길이, x는 높낮이가 됨)
+* 노선 폭 Approx Size (20 ,100, z) (z는 길이)
 
 ![image](https://user-images.githubusercontent.com/50050003/210349479-118377b1-92dc-4134-81b1-0231f729cf0d.png)
