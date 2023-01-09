@@ -28,4 +28,4 @@
   * Short ver
 ![image](https://user-images.githubusercontent.com/50050003/210349479-118377b1-92dc-4134-81b1-0231f729cf0d.png)
 
-* 물 "LowpolyStyle>Asia>Meshes>SM_ZenGardenWater"의 오븍젝트 배치 시 scale(0.44, 0.75)로 조정
+* 물 "LowpolyStyle>Asia>Meshes>SM_ZenGardenWater"의 오븍젝트 배치 시 scale(0.44, 0.75)로 조정, position의 z값을 -130
