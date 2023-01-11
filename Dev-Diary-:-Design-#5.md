@@ -13,8 +13,8 @@
   * 카메라는 선택한 열차를 줌인하며, 동차를 따라간다.
   * 팝업 UI는 동차가 보이도록 동차 위에 생성된다.
   * 시간은 설정한 빠르기 그대로 흐른다.
-![image](https://user-images.githubusercontent.com/50050003/211806522-88da3ae0-9f73-4fa7-ba50-f8d1e843de32.png)
-![image](https://user-images.githubusercontent.com/50050003/211806562-f9178ee5-9cf0-4f9c-bd62-61764d117b7e.png)
+![image](https://user-images.githubusercontent.com/50050003/211807882-55f15224-d0ba-4fbb-9583-ee87660af80b.png)
+![image](https://user-images.githubusercontent.com/50050003/211807862-6c739697-6a59-49d1-aec3-6a0bcb576d5b.png)
 
 
 * 역 업그레이드
