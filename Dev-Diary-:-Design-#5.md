@@ -13,9 +13,8 @@
   * 카메라는 선택한 열차를 줌인하며, 동차를 따라간다.
   * 팝업 UI는 동차가 보이도록 동차 위에 생성된다.
   * 시간은 설정한 빠르기 그대로 흐른다.
-![image](https://user-images.githubusercontent.com/50050003/211807882-55f15224-d0ba-4fbb-9583-ee87660af80b.png)
-![image](https://user-images.githubusercontent.com/50050003/211807862-6c739697-6a59-49d1-aec3-6a0bcb576d5b.png)
-
+![image](https://user-images.githubusercontent.com/50050003/211808092-e52abddb-aac4-423f-afdb-8456ed6b3193.png)
+![image](https://user-images.githubusercontent.com/50050003/211808143-7d21d8bc-dac4-460d-82b8-4eca07cdc6da.png)
 
 * 역 업그레이드
   * 역 업그레이드는 상점이 아니라 팝업 UI가 생긴다
@@ -24,7 +23,7 @@
   * 카메라는 선택한 역을 줌인한다.
   * 팝업 UI는 역이 보이도록 역의 위에 생성된다.
   * 시간은 설정한 빠르기 그대로 흐른다.
-![image](https://user-images.githubusercontent.com/50050003/211248093-f9bd52f5-c4ac-4736-a954-cccc6eb50c10.png)
+![image](https://user-images.githubusercontent.com/50050003/211808188-2f887508-787f-408e-b143-47ba129d5dff.png)
 
 * 역 후보지
   * 팝업 UI는 한 역을 더블 클릭 시 나온다.
@@ -32,7 +31,7 @@
   * 카메라는 선택한 역 후보지를 줌인한다.
   * 팝업 UI는 역 후보지가 보이도록 역 후보지의 위에 생성된다.
   * 시간은 설정한 빠르기 그대로 흐른다.
-![image](https://user-images.githubusercontent.com/50050003/211248039-4a2fb3d0-2cc6-43ee-82dc-b9ee7e3909a3.png)
+![image](https://user-images.githubusercontent.com/50050003/211808287-40647050-9710-450a-be58-79f810db040a.png)
 
 * 파괴된 역
   * 팝업 UI는 한 역을 더블 클릭 시 나온다.
@@ -40,4 +39,4 @@
   * 카메라는 선택한 파괴된 역을 줌인한다.
   * 팝업 UI는 파괴된 역이 보이도록 파괴된 역의 위에 생성된다.
   * 시간은 설정한 빠르기 그대로 흐른다.
-![image](https://user-images.githubusercontent.com/50050003/211248026-0700853f-62d9-4d3f-ab4e-b3e211f52ae5.png)
+![image](https://user-images.githubusercontent.com/50050003/211808325-b8e46ce4-c3d5-4059-9778-53ea2141409e.png)
