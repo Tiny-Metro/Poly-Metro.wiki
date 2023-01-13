@@ -52,6 +52,7 @@
   * 아래와 같은 상항은 주황색 노선이 세모역을 통과하는 것으로 세모역을 들리지 않는다.
 ![image](https://user-images.githubusercontent.com/50050003/211809611-7f0e874d-c9eb-4acc-81b1-6837d6b18883.png)
   * 노선의 색상
+
 ![image](https://user-images.githubusercontent.com/50050003/212256583-7d0ba77d-c117-45f7-9fbd-0c024837ce53.png)
   * 노선은 총 8종류
 
