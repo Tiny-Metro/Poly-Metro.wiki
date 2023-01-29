@@ -70,7 +70,13 @@
     * 승객의 등장씬, 탑승씬, 퇴장씬은 따로 없으며, 틱에 맞추어 생성 및 삭제, 이동한다.
     * 승객 대기는 해당 역의 오른쪽으로 2열 횡대 정렬한다.
 
-![image](https://user-images.githubusercontent.com/50050003/209111187-50a3ba11-16fd-4dc9-a5f6-9ac91c2f0704.png)
+*열차
+  * 일반 열차
+![image](https://user-images.githubusercontent.com/50050003/215314278-ccdf27ed-da18-4261-8ac1-f172c35e0deb.png)
+
+  * 업그레이드 된 열차
+![image](https://user-images.githubusercontent.com/50050003/215314268-b3ec7f32-6b01-4d91-9858-96915f0d7bc2.png)
+
 
 * 아이템 사용
   * 아이템을 드레그하여 사용할 수 있지만, 중간에 취소가 가능하도록 화면 아래에 취소 UI가 존재한다.
