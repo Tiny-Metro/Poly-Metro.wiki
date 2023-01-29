@@ -81,11 +81,16 @@
     * 승객 대기는 해당 역의 오른쪽으로 2열 횡대 정렬한다.
 
 * 열차
-  * 일반 열차
-![image](https://user-images.githubusercontent.com/50050003/215314278-ccdf27ed-da18-4261-8ac1-f172c35e0deb.png)
+  * 열차는 동차와 객차로 나뉘어진다.
+  * 열차는 노선 위에 돌아다닌다.
+  * 노선 배치 시 열차가 있을 시 자동으로 한 개 배치되지만, 열차가 없으면 노선만 배치된다.
+  * 열차는 6인승, 업그레이드된 8인승이다.
+  * 동차와 객차 업그레이드는 각각 업그레이드된다.
+  * 열차는 노선을 연결한 순서를 따라서 움직인다.
 
-  * 업그레이드 된 열차
-![image](https://user-images.githubusercontent.com/50050003/215314268-b3ec7f32-6b01-4d91-9858-96915f0d7bc2.png)
+|일반 열차|업그레이드 된 열차|
+|--|--|
+|![image](https://user-images.githubusercontent.com/50050003/215314278-ccdf27ed-da18-4261-8ac1-f172c35e0deb.png)|![image](https://user-images.githubusercontent.com/50050003/215314268-b3ec7f32-6b01-4d91-9858-96915f0d7bc2.png)|
 
 
 * 아이템 사용
