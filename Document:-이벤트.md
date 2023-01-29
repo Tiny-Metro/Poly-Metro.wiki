@@ -5,7 +5,7 @@
 * 객차 기본 승객 수용량은 6
 * 역 기본 승객 수용량은 10
 * 게임 시작 시 기본으로 역 3개, 노선 3개, 터널 3개, 다리 3개, 동차 3개가 주어짐.
-* 업그레이드 : 해당 객체를 클릭하면 [업그레이드 화면](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Design-%235) 등장
+* 업그레이드 : 해당 객체를 더블 클릭하면 [업그레이드 화면](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Design-%235) 등장
   * 동차 업그레이드 : 40$
     * 업그레이드한 동차는 속도가 50% 증가
     * 동차의 수용 인구 2명 증가
