@@ -90,6 +90,8 @@
 |시민 인터뷰 긍정|5.00%|8.75%|12.50%|16.25%|20.00%|
 |시민 인터뷰 부정|20.00%|16.25%|12.50%|8.75%|5.00%|
 
+* [이벤트 플레이버 텍스트](https://cstrnull00.notion.site/512865f1237c44ac8b42e9dfce00721a)
+
 ***
 # [은행](https://github.com/Tiny-Metro/Tiny-Metro/discussions/51)
 * 대출
