@@ -50,7 +50,6 @@
   * 노선에 열차를 놓을 때 열차의 방향을 결정할 수 있다.
 ![image](https://user-images.githubusercontent.com/50050003/209504306-5153f7cb-41fa-40db-a456-e83b21d74d45.png)
   * 아래와 같은 상항은 주황색 노선이 세모역을 통과하는 것으로 세모역을 들리지 않는다.
-  * 우클릭을 통해 역을 통과 혹은 연결을 할 수 있다.
 ![image](https://user-images.githubusercontent.com/50050003/211809611-7f0e874d-c9eb-4acc-81b1-6837d6b18883.png)
   * 노선의 색상
 
