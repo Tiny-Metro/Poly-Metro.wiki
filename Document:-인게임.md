@@ -10,8 +10,10 @@
 ![image](https://user-images.githubusercontent.com/50050003/209111624-7a003d10-2ca9-4b38-81e8-7d6243ee7cf5.png)
 
   * 역은 불만도를 가지며, 최대 100, 최소 0이다.
-    * 특정 역의 불만도가 40 이상이면 게임 화면 외부에서 역 옆에 불만도가 게이지로 표시된다.
+    * 특정 역의 불만도가 50이상이면 게임 화면 외부에서 역 옆에 불만도가 게이지로 표시된다.(50부터 노란색, 75부터 빨간색)
     * 특정 역의 불만도가 100에 도달하면 해당 역으로 카메라를 줌인하고 게임 오버 화면을 띄운다.
+    * ![image](https://user-images.githubusercontent.com/50050003/221392869-0b774479-1273-44be-97ac-f1985e073b67.png)
+
     * [정책](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%A0%95%EC%B1%85), [이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%9D%B4%EB%B2%A4%ED%8A%B8) 등에 의해 아래 불만도 상승/감소량은 변경될 수 있으며, 퍼센트 연산은 합적용된다.
 
 ||변화량|계산 주기|
