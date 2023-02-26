@@ -95,7 +95,7 @@
 |![image](https://user-images.githubusercontent.com/50050003/215314278-ccdf27ed-da18-4261-8ac1-f172c35e0deb.png)|![image](https://user-images.githubusercontent.com/50050003/215314268-b3ec7f32-6b01-4d91-9858-96915f0d7bc2.png)|
   * 열차 위 승객 배치(Rocation(20,0,-90))
 
-|일반 동차|Location|2열|일반 객차 승객|Location|
+|일반 동차 승객|Location|2열|일반 객차 승객|Location|
 |--|--|--|--|--|
 |(10,55,190) | (10,-55,190)||(110,55,190) | (110,-55,190)|
 |(-100,55,190) | (-100,-55,190)||(0,55,190) | (0,-55,190)|
