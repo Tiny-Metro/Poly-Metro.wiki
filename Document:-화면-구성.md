@@ -2,7 +2,6 @@
 * [메인화면](#메인화면)
   * [시작하기](##시작하기)
   * [설정](##설정)
-    * [튜토리얼](###튜토리얼)
   * [종료하기](###종료하기)
 * [인게임](#인게임)
 * [엔딩](#엔딩)
@@ -26,12 +25,9 @@
    * 화면 크기는 데스크톱 기준 전체화면, 창모드 가능
    * 볼륨 크기는 0부터 100까지 조절 가능
    * 언어는 한국어, 영어 지원
-   * 튜토리얼을 할 수 있는 버튼이 있다.
+   * 튜토리얼을 할 수 있는 버튼이 있다.([Document: 튜토리얼](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC)을 참고바란다.)
 * ![image](https://user-images.githubusercontent.com/50050003/224525874-fc670457-e868-4872-8997-537a814d7788.png)
 
-### 튜토리얼
-* 튜토리얼은 [서울의 일부 지역](https://github.com/Tiny-Metro/Tiny-Metro/issues/155)에서 진행된다.
-* 튜토리얼에서 [해당 이슈](https://github.com/Tiny-Metro/Tiny-Metro/issues/117)와 같은 내용을 설명한다.
 
 ## 종료하기
 * "종료하기" 버튼 클릭 시 게임을 종료한다.
