@@ -17,7 +17,7 @@
    * "새 게임", "이어서하기"를 선택할 수 있다.(모드가 생길 경우 모드 선택이 생긴다, 아직 모드는 일반 모드만 존재)
    * "새 게임"클릭 시 해당 맵의 인게임으로 넘어간다.
    * "이어서하기"클릭 시 해당 맵에서 이전에 플레이했던 저장 내용을 불러와 이어서 게임을 불러온다.
-* ![image](https://user-images.githubusercontent.com/50050003/224525868-93d4852e-b7b5-421c-a0ae-060c6826cc36.png)
+![image](https://user-images.githubusercontent.com/50050003/224525868-93d4852e-b7b5-421c-a0ae-060c6826cc36.png)
 
 ## 설정
 * "설정"버튼 클릭 시 "설정창"이 뜬다.
@@ -25,8 +25,8 @@
    * 화면 크기는 데스크톱 기준 전체화면, 창모드 가능
    * 볼륨 크기는 0부터 100까지 조절 가능
    * 언어는 한국어, 영어 지원
-   * 튜토리얼을 할 수 있는 버튼이 있다.([Document: 튜토리얼](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC)을 참고바란다.)
-* ![image](https://user-images.githubusercontent.com/50050003/224525874-fc670457-e868-4872-8997-537a814d7788.png)
+   * [튜토리얼](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC)을 할 수 있는 버튼이 있다.
+![image](https://user-images.githubusercontent.com/50050003/224525874-fc670457-e868-4872-8997-537a814d7788.png)
 
 
 ## 종료하기
@@ -40,9 +40,9 @@
   * 업데이트의 기준은 항상 날이 지나는 0시이다.
   * "시간"을 클릭 시 아래에 "일시정지", "재생", "빨리 감기" 버튼이 등장한다.
 
-* 우측에는 이용 가능한 "노선"이 표시된다.
+* 우측에는 이용 가능한 "[노선](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B8%EA%B2%8C%EC%9E%84#%EB%85%B8%EC%84%A0)"이 표시된다.
 
-* 우측 하단에는 "햄버거 버튼"이 있고 클릭 시 "은행", "상점", "정책"이 나온다.
+* 우측 하단에는 "햄버거 버튼"이 있고 클릭 시 "[은행](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%83%81%EC%A0%90%EA%B3%BC-%EC%9D%80%ED%96%89#%EC%9D%80%ED%96%89)", "[상점](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%83%81%EC%A0%90%EA%B3%BC-%EC%9D%80%ED%96%89#%EC%83%81%EC%A0%90)", "[정책](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%A0%95%EC%B1%85%EA%B3%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%A0%95%EC%B1%85)"이 나온다.
    * "은행"버튼 클릭 시 "은행창"이 나온다.
    * "상점"버튼 클릭 시 "상점창"이 나온다.
    * "정책"버튼 클릭 시 "정책창"이 나온다.
@@ -56,7 +56,7 @@
    * "설정"클릭 시 "설정창"으로 넘어간다.
    * "도시통계"클릭 시 현재 상태로 끝낼 시 나오는 "엔딩 화면"을 볼 수 있다.
    * "나가기"클릭 시 "저장을 하지 않고 나가겠습니까?"를 물어보고 수락 시 게임을 나가고 거절 시 다시 "인게임 설정창"으로 돌아간다.
-* ![image](https://user-images.githubusercontent.com/50050003/224525750-18aa531b-b18e-4b5b-b5e8-325010cbb92c.png)
+![image](https://user-images.githubusercontent.com/50050003/224525750-18aa531b-b18e-4b5b-b5e8-325010cbb92c.png)
 
 * 좌측에는 현재 사용 가능한 아이템을 확인할 수 있다.
 
@@ -65,7 +65,6 @@
 * 새로운 이벤트가 등장 시 "이벤트"에 헤드라인이 뜬다.
 
 * 이외에 인게임 관련 정보는 "[Document: 인게임](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B8%EA%B2%8C%EC%9E%84)"을 참고 바란다.
-* "은행", "상점", "정책", "이벤트" 관련 정보는 "[Document: 이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B4%EB%B2%A4%ED%8A%B8)"를 참고 바란다.
 
 * ![image](https://user-images.githubusercontent.com/50050003/224525823-acb7baa5-abf9-4150-b4a5-480375bb0de3.png)
 
