@@ -31,5 +31,5 @@ Dev Diary for Tiny-Metro
 - [Document: 게임화면](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1)
 - [Document: 인게임](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B8%EA%B2%8C%EC%9E%84)
 - [Document: 정책과 이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B4%EB%B2%A4%ED%8A%B8)
-- [Document: 튜토리얼](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC)\
+- [Document: 튜토리얼](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC)
 - [Document: 상점](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%83%81%EC%A0%90)
