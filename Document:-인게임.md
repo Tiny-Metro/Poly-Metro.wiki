@@ -46,25 +46,24 @@
     * 파괴된 역 내부 색상 코드: RGB(0.5,0.25,0.25),HSV(0,0.5,0.5), 테두리 색상 코드: RGB(0,0,0),HSV(0,0,0)
 
 ## 노선
-  * 노선은 한번 클릭 방식으로 연결한다.
-  * 어느 한 역에서 드래그 시 다른 역을 안 만나면, 노선이 생성 되지 않는다.
-  * 어느 한 역에서 드래그 시 다른 역을 만나면, 노선이 생긴다.
+  * 두 역을 순차적으로 클릭하면 새 노선이 생성된다.
+    * 이 때, 사용 가능한 노선의 수가 부족하다면 생성될 수 없다.
+  * 노선의 양 끝에는 T자 핸들이 있으며, 해당 핸들을 클릭하고 새 역을 클릭하면 노선이 연장되고, 이전 역을 클릭하면 노선이 삭제된다.
   * 노선은 언제든지 편집이 가능하다.
-  * 노선의 끝 부분에는 노선을 조절의 끝을 조절할 수 있는 꼬투리가 있다.
-  * 노선에 열차를 놓을 때 열차의 방향을 결정할 수 있다.
-![image](https://user-images.githubusercontent.com/50050003/209504306-5153f7cb-41fa-40db-a456-e83b21d74d45.png)
+  * 노선에 열차를 놓을 때 열차는 가장 가까운 역 방향으로 진행한다
+  ![image](https://user-images.githubusercontent.com/50050003/209504306-5153f7cb-41fa-40db-a456-e83b21d74d45.png)
   * 아래와 같은 상항은 주황색 노선이 세모역을 통과하는 것으로 세모역을 들리지 않는다.
-![image](https://user-images.githubusercontent.com/50050003/211809611-7f0e874d-c9eb-4acc-81b1-6837d6b18883.png)
-  * 노선의 색상 (서울 맵)
+  ![image](https://user-images.githubusercontent.com/50050003/211809611-7f0e874d-c9eb-4acc-81b1-6837d6b18883.png)
+ 
+* 노선의 색상 (서울)
 
-|노선|HEX|노선|HEX|
-|--|--|--|--|
-|1호선|![image](https://user-images.githubusercontent.com/50050003/215316279-4eb97faa-8db1-4f5d-b93d-e1bdedf3c28c.png)|2호선|![image](https://user-images.githubusercontent.com/50050003/215316319-c2d0debf-bdf4-4b4d-a9a2-f925883df59a.png)|
-|3호선|![image](https://user-images.githubusercontent.com/50050003/215320431-59ed6e6b-43f4-4a35-9f9b-3374782813ca.png)|4호선|![image](https://user-images.githubusercontent.com/50050003/215320451-52a41fd2-5ffd-4c85-b6b4-20aff4aa86b0.png)|
-|5호선|![image](https://user-images.githubusercontent.com/50050003/215320469-18d38ef1-81d9-45a6-a1d7-5381d27cce1e.png)|6호선|![image](https://user-images.githubusercontent.com/50050003/215320487-0c609067-d17f-4ccd-8d7e-02d711afcd27.png)|
-|7호선|![image](https://user-images.githubusercontent.com/50050003/215320496-1cbb1888-a231-40fe-93d1-e1859ba3c8c5.png)|8호선|![image](https://user-images.githubusercontent.com/50050003/215320511-8809a9b2-f62d-449b-b9d4-46cf3aaa6d84.png)|
+  |노선|HEX|노선|HEX|
+  |--|--|--|--|
+  |1호선|![image](https://user-images.githubusercontent.com/50050003/215316279-4eb97faa-8db1-4f5d-b93d-e1bdedf3c28c.png)|2호선|![image](https://user-images.githubusercontent.com/50050003/215316319-c2d0debf-bdf4-4b4d-a9a2-f925883df59a.png)|
+  |3호선|![image](https://user-images.githubusercontent.com/50050003/215320431-59ed6e6b-43f4-4a35-9f9b-3374782813ca.png)|4호선|![image](https://user-images.githubusercontent.com/50050003/215320451-52a41fd2-5ffd-4c85-b6b4-20aff4aa86b0.png)|
+  |5호선|![image](https://user-images.githubusercontent.com/50050003/215320469-18d38ef1-81d9-45a6-a1d7-5381d27cce1e.png)|6호선|![image](https://user-images.githubusercontent.com/50050003/215320487-0c609067-d17f-4ccd-8d7e-02d711afcd27.png)|
+  |7호선|![image](https://user-images.githubusercontent.com/50050003/215320496-1cbb1888-a231-40fe-93d1-e1859ba3c8c5.png)|8호선|![image](https://user-images.githubusercontent.com/50050003/215320511-8809a9b2-f62d-449b-b9d4-46cf3aaa6d84.png)|
 
-  * 서울 맵에서 노선은 총 8종류
 
 ## 승객
   * [승객 생성 시간](https://github.com/Tiny-Metro/Tiny-Metro/discussions/20)
