@@ -35,7 +35,7 @@
     * 특정 역의 불만도가 50이상이면 게임 화면 외부에서 역 옆에 불만도가 게이지로 표시된다.(50부터 노란색, 75부터 빨간색)
     ![image](https://user-images.githubusercontent.com/50050003/221392869-0b774479-1273-44be-97ac-f1985e073b67.png)
     * 특정 역의 불만도가 100에 도달하면 해당 역으로 카메라를 줌인하고 게임 오버 화면을 띄운다.
-    * [정책](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%A0%95%EC%B1%85), [이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%9D%B4%EB%B2%A4%ED%8A%B8) 등에 의해 아래 불만도 상승/감소량은 변경될 수 있으며, 퍼센트 연산은 합적용된다.
+    * [정책](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%A0%95%EC%B1%85%EA%B3%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%A0%95%EC%B1%85) 등에 의해 아래 불만도 상승/감소량은 변경될 수 있으며, 퍼센트 연산은 합적용된다.
 
 ||변화량|계산 주기|
 |--|--|--|
@@ -45,7 +45,7 @@
 |역이 파괴될 시|+5|1회|
 |역이 제거될 시|+20|1회|
 
-  * [정책](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%A0%95%EC%B1%85), [이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%9D%B4%EB%B2%A4%ED%8A%B8) 등에 의해 합/감산되는 불만도 상승/감소량은 다음과 같은 공식으로 적용된다.
+  * [정책](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%A0%95%EC%B1%85%EA%B3%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%A0%95%EC%B1%85) 등에 의해 합/감산되는 불만도 상승/감소량은 다음과 같은 공식으로 적용된다.
     * (불만도 상승량) + (불만도 상승량의 절댓값) * (변경되어야 하는 퍼센티지)
       * ex) 현재 적용된 불만도 상승량이 10% 증가일 때, 승객이 열차 탑승할 때마다 -4.5씩, 역이 파괴될 때마다 5.5씩 불만도가 증가한다.
       * ex) 현재 적용된 불만도 상승량이 20% 감소일 때, 승객이 열차 탑승할 때마다 -6씩, 역이 파괴될 마다 4씩 불만도가 증가한다.
@@ -134,7 +134,7 @@
 1. 불만도
 2. 소지금
   * 수익은 발생할 때마다 들어오며 승객 수, 요금, 환승 요금 징수/미징수에 따라 결정
-  * 소지금에서 매주가 끝날 때(일요일에서 월요일로 넘어가는 0시)마다 서비스 비용, 각 [정책](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%A0%95%EC%B1%85) 비용이 지불한다.
+  * 소지금에서 매주가 끝날 때(일요일에서 월요일로 넘어가는 0시)마다 서비스 비용, 각 [정책](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%A0%95%EC%B1%85%EA%B3%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%A0%95%EC%B1%85) 비용이 지불한다.
   * 소지금은 음수가 가능하지만 음수인 채로 오래 지속 될 시 게임 오버 (추후 제공)
 
 ***
