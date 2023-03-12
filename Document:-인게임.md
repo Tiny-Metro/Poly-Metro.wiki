@@ -50,7 +50,7 @@
       * ex) 현재 적용된 불만도 상승량이 10% 증가일 때, 승객이 열차 탑승할 때마다 -4.5씩, 역이 파괴될 때마다 5.5씩 불만도가 증가한다.
       * ex) 현재 적용된 불만도 상승량이 20% 감소일 때, 승객이 열차 탑승할 때마다 -6씩, 역이 파괴될 마다 4씩 불만도가 증가한다.
 
-  * 역 파괴 [이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%9D%B4%EB%B2%A4%ED%8A%B8) 발생 시 해당 역은 비활성화된다.
+  * 역 파괴 [이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%A0%95%EC%B1%85%EA%B3%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%9D%B4%EB%B2%A4%ED%8A%B8) 발생 시 해당 역은 비활성화된다.
     * 파괴된 역이 연결된 노선에 기차는 다닐 수 있지만 해당 역에는 정차하지 않는다.
     * 파괴된 역은 승객이 없어지고, 하루에 불만도가 5씩 오르도록 한다.
     * 파괴된 역의 경우 제거할 수 있는 옵션을 추가한다.
@@ -87,7 +87,7 @@
     * 각 역이 활성화 된 시점부터 역마다 틱을 가진다.
     * 각 역에서 반나절(일반 속도 기준 6초, 빠른 속도 3초)마다 66% 확률로 승객이 생성한다.
     * 곱적용으로 계산한다.
-    * 여러 [이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%9D%B4%EB%B2%A4%ED%8A%B8)를 통해 승객의 생성량이 변화할 수 있다.
+    * 여러 [이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%A0%95%EC%B1%85%EA%B3%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8#%EC%9D%B4%EB%B2%A4%ED%8A%B8)를 통해 승객의 생성량이 변화할 수 있다.
 
   * [승객 에셋](https://github.com/Tiny-Metro/Tiny-Metro/discussions/53)
     * 승객은 목적지의 모양과 같은 모양을 가진다.
