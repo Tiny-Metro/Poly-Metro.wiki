@@ -57,16 +57,12 @@
 ![image](https://user-images.githubusercontent.com/50050003/211809611-7f0e874d-c9eb-4acc-81b1-6837d6b18883.png)
   * 노선의 색상 (서울 맵)
 
-|노선|HEX|
-|--|--|
-|1호선|![image](https://user-images.githubusercontent.com/50050003/215316279-4eb97faa-8db1-4f5d-b93d-e1bdedf3c28c.png)|
-|2호선|![image](https://user-images.githubusercontent.com/50050003/215316319-c2d0debf-bdf4-4b4d-a9a2-f925883df59a.png)|
-|3호선|![image](https://user-images.githubusercontent.com/50050003/215320431-59ed6e6b-43f4-4a35-9f9b-3374782813ca.png)|
-|4호선|![image](https://user-images.githubusercontent.com/50050003/215320451-52a41fd2-5ffd-4c85-b6b4-20aff4aa86b0.png)|
-|5호선|![image](https://user-images.githubusercontent.com/50050003/215320469-18d38ef1-81d9-45a6-a1d7-5381d27cce1e.png)|
-|6호선|![image](https://user-images.githubusercontent.com/50050003/215320487-0c609067-d17f-4ccd-8d7e-02d711afcd27.png)|
-|7호선|![image](https://user-images.githubusercontent.com/50050003/215320496-1cbb1888-a231-40fe-93d1-e1859ba3c8c5.png)|
-|8호선|![image](https://user-images.githubusercontent.com/50050003/215320511-8809a9b2-f62d-449b-b9d4-46cf3aaa6d84.png)|
+|노선|HEX|노선|HEX|
+|--|--|--|--|
+|1호선|![image](https://user-images.githubusercontent.com/50050003/215316279-4eb97faa-8db1-4f5d-b93d-e1bdedf3c28c.png)|2호선|![image](https://user-images.githubusercontent.com/50050003/215316319-c2d0debf-bdf4-4b4d-a9a2-f925883df59a.png)|
+|3호선|![image](https://user-images.githubusercontent.com/50050003/215320431-59ed6e6b-43f4-4a35-9f9b-3374782813ca.png)|4호선|![image](https://user-images.githubusercontent.com/50050003/215320451-52a41fd2-5ffd-4c85-b6b4-20aff4aa86b0.png)|
+|5호선|![image](https://user-images.githubusercontent.com/50050003/215320469-18d38ef1-81d9-45a6-a1d7-5381d27cce1e.png)|6호선|![image](https://user-images.githubusercontent.com/50050003/215320487-0c609067-d17f-4ccd-8d7e-02d711afcd27.png)|
+|7호선|![image](https://user-images.githubusercontent.com/50050003/215320496-1cbb1888-a231-40fe-93d1-e1859ba3c8c5.png)|8호선|![image](https://user-images.githubusercontent.com/50050003/215320511-8809a9b2-f62d-449b-b9d4-46cf3aaa6d84.png)|
 
   * 노선은 총 8종류
 
