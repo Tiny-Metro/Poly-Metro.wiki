@@ -8,6 +8,7 @@
 
 # 튜토리얼 대본
 * [튜토리얼 대본에 관한 issue](https://github.com/Tiny-Metro/Tiny-Metro/issues/117)
+
 [튜토리얼 처음부터 호출]
 
 [>]
