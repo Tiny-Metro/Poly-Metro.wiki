@@ -68,7 +68,6 @@
 * "은행", "상점", "정책", "이벤트" 관련 정보는 "[Document: 이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B4%EB%B2%A4%ED%8A%B8)"를 참고 바란다.
 
 * ![image](https://user-images.githubusercontent.com/50050003/224525823-acb7baa5-abf9-4150-b4a5-480375bb0de3.png)
-![image](https://user-images.githubusercontent.com/50050003/215322574-70766b3b-c24c-49e2-8e91-521e0baadb55.png)
 
 ***
 # 엔딩
