@@ -1,6 +1,7 @@
 # 튜토리얼 위치
 * 씬 설정 SM_Ground, SM_Mountain, SM_Water의 Location(0,0,200)일 때 (8000, 1100, 5700)위치
   * 상세 설정 Player Start: Location(-7500, -31000, 0), Camera Arm Spring 11500
+![image](https://user-images.githubusercontent.com/50050003/222081307-7f325f33-bb2e-4af2-b910-567aad4fbc43.png)
 
 # 튜토리얼 대본
 * [튜토리얼 대본에 관한 issue](https://github.com/Tiny-Metro/Tiny-Metro/issues/117)
