@@ -8,7 +8,7 @@
   - 이재원: Train배치 최적화(열차 드래그 앤 드롭)
 - 노선 겹침 처리
 - 테스트를 위한 치트 코드 필요 요청
-- UI
+- UI 진행 사항(mock up ver)
   - ![image](https://user-images.githubusercontent.com/50050003/229352100-e57e8e3c-f5c5-4eda-b367-5ee4a3b57b4e.png)
 - 다음 회의 4월 27일 이후
   - 시험 기간과 관련 없는 주에 개발 및 기획 진행, 카톡 및 Discussions으로 질문하기
