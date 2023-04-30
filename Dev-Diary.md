@@ -12,11 +12,12 @@ Dev Diary for Tiny-Metro
 - [Dev Diary : All in One #5](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%235)
 - [Dev Diary : All in One #6](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%236)
 - [Dev Diary : All in One #7](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%237)
-- [Dec Diary : All in One #8](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%238)
-- [Dec Diary : All in One #9](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%239)
-- [Dec Diary : All in One #10](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%2310)
-- [Dec Diary : All in One #11](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%2311)
-- [Dec Diary : All in One #12](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary:-All-in-One-%2312)
+- [Dev Diary : All in One #8](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%238)
+- [Dev Diary : All in One #9](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%239)
+- [Dev Diary : All in One #10](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%2310)
+- [Dev Diary : All in One #11](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-All-in-One-%2311)
+- [Dev Diary : All in One #12](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary:-All-in-One-%2312)
+- [Dev Diary : All in One #13](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary:-All-in-One-%2313)
 
 ## Design
 - [Dev Diary : Design #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Design-%231)
