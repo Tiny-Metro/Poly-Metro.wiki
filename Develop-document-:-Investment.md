@@ -78,7 +78,12 @@ Invesmtnet의 함수는 다음과 같다.
   - Investment의 생성함수이다. Bank에서 호출되어 Investment를 생성한다
   - 인자로 들어온 값들은 Investment가 가져야 할 정보들 및 행동들이다.
 - void SetDaytime(int32 T)
-  - Daytime을 초기화하는 Setter함수이다.
+- void SetInvestmentData(FInvestmentData Data)
+- void SetAcceptAction(TFunction<void(void)> Action)
+- void SetSuccessAction(TFunction<void(void)> Action)
+- void SetFailAction(TFunction<void(void)> Action)
+- void SetStateCheckFunction(TFunction<InvestmentState(void)> Check)
+  - 각각의 클래스 필드를 초기화하는 Setter함수이다.
 - void InitInvestment()
   - Investment를 시작 전 상태로 되돌리는 함수이다.
   - Investment의 최초 생성, 종료 시 호출되어 이후에 다시 사용될 수 있도록 한다.
@@ -92,3 +97,6 @@ Invesmtnet의 함수는 다음과 같다.
 - InvestmentState CheckInvestmentProcess()
   - Investment의 조건함수를 호출하여 현재 상황을 확인하는 함수이다.
   - 조건함수의 반환 여부에 따라 Investment의 성공, 실패 행동 또한 호출될 수 있다.
+- void NotifyDailyTask()
+  - Bank의 DailyTask함수에 의해 호출되는 0시 알림 함수이다.
+  - Investment의 시간 관련 기능이 게임 시간 0시를 조건으로 하기 때문에 추가했다.
