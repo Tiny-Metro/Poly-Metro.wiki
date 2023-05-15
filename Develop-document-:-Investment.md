@@ -71,3 +71,24 @@ Investment의 필드는 다음과 같다.
 - SuccessAction (TFunction<void(void)>) : Investment의 성공 시 행동을 구현한 함수 포인터 필드이다.
 - FailAction (TFunction<void(void)>) : Investment의 실패 시 행동을 구현한 함수 포인터 필드이다.
 - ConditionCheckFunction (TFunction<InvestmentState(void)>) : Investment의 조건을 검사하는 함수 포인터 필드이다.
+### Function
+Invesmtnet의 함수는 다음과 같다.
+
+- static UInvestment* CreateInvestment(FInvestment Data, int32 Daytime, TFUnction<void(void)> Accept, TFUnction<void(void)> Start, TFUnction<void(void)> Fail,
+  - Investment의 생성함수이다. Bank에서 호출되어 Investment를 생성한다
+  - 인자로 들어온 값들은 Investment가 가져야 할 정보들 및 행동들이다.
+- void SetDaytime(int32 T)
+  - Daytime을 초기화하는 Setter함수이다.
+- void InitInvestment()
+  - Investment를 시작 전 상태로 되돌리는 함수이다.
+  - Investment의 최초 생성, 종료 시 호출되어 이후에 다시 사용될 수 있도록 한다.
+- void InvestmentStart()
+  - Investment를 Processing상태로 전환시킨다.
+  - Processing상태로 전환될 때, AcceptAction을 호출한다.
+- FInvestmentData GetInvestmentData() const
+  - InvestmentData를 반환하는 Getter함수이다.
+- InvestmentState GetState() const;
+  - InvestmentState를 반환하는 Getter함수이다.
+- InvestmentState CheckInvestmentProcess()
+  - Investment의 조건함수를 호출하여 현재 상황을 확인하는 함수이다.
+  - 조건함수의 반환 여부에 따라 Investment의 성공, 실패 행동 또한 호출될 수 있다.
