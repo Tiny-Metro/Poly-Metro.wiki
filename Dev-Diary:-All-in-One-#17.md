@@ -28,7 +28,7 @@
 - 김경준: 마우스 휠로 줌인과 줌아웃
 - 오성혁: 이슈 정리 및 타임 라인 정리
 
-다음 회의 디스코드 6월 4일(일) 오후 8시
+다음 회의 디스코드 오후 8시
 
 # Participants
 * [cstrnull00](https://github.com/cstrnull00)
