@@ -14,6 +14,7 @@
     - 다큐먼트, Q&A를 디스커션으로 올리는 게 어떨까?
     - 프로젝트 상 다양한 방식을 사용하므로, 우리가 이렇게 사용하도록 이용했으니 괜찮을 것
   - [언리얼 코딩 표준](https://docs.unrealengine.com/4.27/ko/ProductionPipelines/DevelopmentSetup/CodingStandard/)을 조금 더 신경 써 보자.
+  - project창을 잘 사용해보자.
 
 # TODO
 - 이재원: 투자 기능
