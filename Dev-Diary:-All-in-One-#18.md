@@ -20,7 +20,9 @@
 - 이재원: 투자 기능
 - 한윤재: 터널과 다리를 레인에 연결
 - 오성혁: 다른 팀원의 타임라인 추가 정리
+- 김다은: 정책 UI 완성 확인, 메인 메뉴 UI 자문 요청, 로고(기본 열차를 활용한 아이콘화)
 
+다음 회의 6월 11일(일) 20시 디스코드
 # Participants
 * [cstrnull00](https://github.com/cstrnull00)
 * [seong0929](https://github.com/seong0929)
