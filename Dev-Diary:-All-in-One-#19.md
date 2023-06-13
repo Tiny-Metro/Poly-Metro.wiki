@@ -16,6 +16,8 @@
 - 김경준: 카메라 기능 간 연결
 - 오성혁: 한윤재 타임라인 업데이트 및 이슈 정리, 열차 간격
 
+다음 회의 투표로 결정
+
 # Participants
 * [cstrnull00](https://github.com/cstrnull00)
 * [seong0929](https://github.com/seong0929)
