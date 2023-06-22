@@ -34,10 +34,13 @@ Dev Diary for Tiny-Metro
 - [Dev Diary : Design #5](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Design-%235)
 
 ## Develop
-- [Development Convention](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Development-Convetion)<br>
-- [Dev Diary : Develop #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Develop-%231)<br>
+### Convention
+- [Development Convention](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Development-Convetion)
+### Develop documentation
 - [Develop document : Investment](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Develop-document-:-Investment)
 - [Develop document : Save System](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Develop-document-:-Save-System)
+### Dev Diary
+- [Dev Diary : Develop #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Develop-%231)<br>
 
 ## Document
 - [Document: 게임화면](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1)
