@@ -48,3 +48,4 @@
 - [Document: 정책과 이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%A0%95%EC%B1%85%EA%B3%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8)
 - [Document: 튜토리얼](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC)
 - [Document: 상점과 은행](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%83%81%EC%A0%90%EA%B3%BC-%EC%9D%80%ED%96%89)
+- [Document: 통계](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%86%B5%EA%B3%84)
