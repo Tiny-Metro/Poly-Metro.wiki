@@ -18,7 +18,7 @@
     - 투자 미션 수락 시스템 대신 업적 시스템으로 변경
   - [Floating message 연출 보완](https://github.com/orgs/Tiny-Metro/projects/2?pane=issue&itemId=31456419)을 참고하여 연출 기획 요청
   - 맵 밖의 역 생성 시 플레이어에게 알려주는 방식 기획 후 이재원에게 전달
-  - [승객 승, 하차 관련 연출 조정](https://github.com/Tiny-Metro/Tiny-Metro/issues/228) 검토 후 이재원에게 전달, TrainUpgrade 브랜치에 있음
+  - [승객 승, 하차 관련 연출 조정](https://github.com/Tiny-Metro/Tiny-Metro/issues/228) 검토 후 이재원에게 전달, TrainUpgrade 브랜치에 있음, [바로가기](https://github.com/orgs/Tiny-Metro/projects/2/views/1?pane=issue&itemId=31565900)
   - 튜토리얼 2안(기능마다 개별적인 튜토리얼, 1안은 메뉴에서 모든 설명을 보는 방식 제안)
 - 김경준: 호출 시 줌인
 - 김다은: 확장 및 삭제 버그와 반투명 버그 수정
