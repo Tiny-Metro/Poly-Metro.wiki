@@ -20,13 +20,66 @@ Investment인스턴스는 Bank가 생성합니다.
 
 생성된 Investment 인스턴스는 Bank UI의 Investment Slot에 의해 참조됩니다.
 
-참조중인 Investment Slot의 Tick함수가 Investment 클래스의 상태를 점검하여, 미션의 상태를 구분합니다.
+Investment Slot은 Widget클래스로, 사용자의 입력과 Investment를 연결하는 역할을 합니다.
 
+Slot을 통해 Investment를 수락할 경우, InvestmentStart함수가 호출됩니다. 이 때, 초기 상태를 기록합니다.
 
+Investment의 진행은 두 가지 방향으로 이루어집니다.
+1. Slot의 Tick이벤트 입니다. InvestmentProcess함수를 호출하여 상태를 점검합니다.
+2. 미션의 기간이 다 되었을 때, InvestmentFinish함수를 호출하여 상태를 점검합니다.
 
+반환하는 상태는 Success, Process, Fail의 3종류입니다.
 
+### State
+Investment는 Ready, Process, Success, Fail의 4가지 상태를 가집니다.
 
+- Ready : Investment가 준비 단계일 때의 상태입니다. Process로 전이할 수 있습니다.
+- Process : Invesmtnet가 진행 단계일 때의 상태입니다. Success혹은 Fail로 전이할 수 있습니다.
+- Success : Investment가 성공 단계일 때의 상태입니다. 상태 전이가 불가능합니다.
+- Fail : Investment가 실패 상태일 때의 상태입니다. 상태 전이가 불가능합니다.
 
+### Bank
+Bank는 Investment를 생성합니다.
+
+생성 시, NewObject함수가 아닌 static Investment::CreateInvestment함수를 사용합니다.
+
+### Field
+Investment의 필드는 다음과 같습니다.
+- InvestmentData (UStruct) : Investment에서 유저에게 노출될 내용(주로 Text)및 제한시간을 담고 있습니다.
+- InvestmentState (UEnum) : Invsetment의 State를 담고 있는 필드입니다.
+- RemainTime (int) : Investment의 남은 기간을 담고 있는 필드입니다.
+
+### Function
+Investment의 함수는 다음과 같습니다.
+- static UInvestment* CreateInvestment(FString ScriptFileName, UInvestmentLuaState* LuaState, UWorld* WorldContextObject)
+  - Investment의 생성 함수입니다. 지정된 파일을 읽어서 Investment를 생성, 반환합니다.
+- void InitInvestment()
+  - Investment를 초기화합니다.
+  - Investment가 생성될 때 한 번 호출됩니다.
+- void ResetInvestment()
+  - Investment를 초기 상태로 설정합니다.
+- void InvestmentStart()
+  - Investment를 시작할 때 호출되는 함수입니다.
+  - Investment의 상태를 Process로 전이합니다.
+  - 내부적으로는 Lua스크립트의 Start함수를 호출합니다.
+- InvestmentState InvestmentProcess()
+  - Investment의 상태를 점검하여 Process, Sucess, Fail의 상태를 반환합니다.
+  - Slot의 Tick에 의해 호출됩니다.
+  - 내부적으로는 Lua스크립트의 Process함수를 호출합니다.
+- InvestmentState InvestmentFinish()
+  - Investment의 상태를 점검하여 Process, Sucess, Fail의 상태를 반환합니다.
+  - Investment의 기한이 다 되었을 때 호출됩니다.
+  - 내부적으로는 Lua스크립트의 Finish함수를 호출합니다.
+- void InvestmentSuccess()
+  - Investment가 Success상태일 때 호출됩니다.
+  - 성공 시 보상을 지급합니다.
+  - 내부적으로는 Lua스크립트의 OnSuccess함수를 호출합니다.
+- bool GetAppearable()
+  - Investment의 출현 조건을 확인하여, 출현 가능 여부를 반환합니다.
+  - 내부적으로는 Lua스크립트의 Appear함수를 호출합니다.
+- void NotifyDailyTask()
+  - 매 일 실행되어야 하는 작업을 수행합니다.
+  - Bank의 DailyTask함수에 의해 자동 호출됩니다.
 
 
 
