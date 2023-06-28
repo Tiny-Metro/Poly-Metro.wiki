@@ -1,5 +1,38 @@
 # 투자미션
 ## 개요
+RPG게임 등지에 존재하는 "퀘스트"와 유사한 시스템입니다.
+
+유저는 은행 UI에서 투자미션을 확인 및 변경할 수 있습니다.
+
+각각의 투자미션의 조건을 만족시키거나 이행할 경우, 지정된 보상이 지급됩니다.
+
+## 기능
+투자 미션은 유저에 의해 추가, 변경(모딩) 이 가능한 시스템입니다.
+
+기본적인 사항은 [Document: 상점과 은행, 투자](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%83%81%EC%A0%90%EA%B3%BC-%EC%9D%80%ED%96%89,-%ED%88%AC%EC%9E%90#%ED%88%AC%EC%9E%90)에 서술되어 있습니다.
+
+## 개발
+투자미션은 Investment클래스에 구현되어 있습니다. (상위 클래스는 UObject입니다.)
+
+Investment인스턴스는 Bank가 생성합니다.
+
+생성 시, 지정된 형식의 스크립트를 로드합니다. (TODO : Investment 모딩 문서 만들기)
+
+생성된 Investment 인스턴스는 Bank UI의 Investment Slot에 의해 참조됩니다.
+
+참조중인 Investment Slot의 Tick함수가 Investment 클래스의 상태를 점검하여, 미션의 상태를 구분합니다.
+
+
+
+
+
+
+
+
+
+
+--- Below is old one ---
+## 개요
 RPG게임 등지에 존재하는 "퀘스트" 와 유사하다.
 
 유저는 은행 UI에서 투자미션을 확인 및 수락할 수 있다.
