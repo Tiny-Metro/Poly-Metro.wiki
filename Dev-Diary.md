@@ -43,6 +43,8 @@
 - [Develop document : Save System](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Develop-document-:-Save-System)
 ### Dev Diary
 - [Dev Diary : Develop #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Develop-%231)<br>
+### etc
+- [Optimization ideas](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Optimization-ideas)
 
 ## Document
 - [Document: 게임화면](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1)
