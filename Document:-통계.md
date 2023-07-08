@@ -87,3 +87,4 @@
  * 잔여 대출금
 
 ## 2.5 설정 - 통계 페이지 및 게임 오버 후 보여주는 통계 페이지
+해당 페이지에서 위의 [1. 통계](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%86%B5%EA%B3%84#1-%ED%86%B5%EA%B3%84)와 동일한 페이지에서 동일한 통계 정보를 보여줍니다.
