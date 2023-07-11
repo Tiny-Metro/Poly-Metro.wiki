@@ -1,0 +1,81 @@
+# 이벤트
+## 개요
+게임을 진행하면서, 특정 확률에 따라 특정 기간동안 특정 효과가 발생하는 기능입니다.
+
+## 기능
+이벤트는 유저에 의해 추가, 변경(모딩) 이 가능한 시스템입니다.
+
+기본적인 사항은 [Document: 정책과 이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%A0%95%EC%B1%85%EA%B3%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8)에 기되어 있습니다.
+
+## 개발 : EventManager
+Event는 EventManager와 Event로 구성됩니다.
+
+그 중, EventManager에 대한 설명입니다.
+
+### Begin play
+EventManager는 GameMode에 의해 게임 시작 시 레벨에 스폰됩니다.
+
+이 때, Event의 역할을 정하는 스크립트 파일을 읽어 초기화합니다.
+
+또한, 일일 확률 계산을 위해 DailyTask함수를 Timer의 Delegate에 Bind합니다.
+
+### Game loop
+EventManager는 Timer에 의해 매일 0시에 이벤트 발생을 시뮬레이션 합니다.
+
+0시에 호출되는 함수는 DailyTask입니다. 이 함수는 상황에 따라 Day카운터를 조정합니다.
+
+이후 시뮬레이션은 DailyTask가 SimulateProbability를 호출하여 수행합니다.
+
+호출된 SimulateProbability함수는 Day값을 기반으로 이벤트 발생을 시뮬레이션 합니다.
+
+이벤트가 발생되어야 하는 경우, 추가로 UpdateEventWeight와 OccurEvent함수를 호출합니다.
+
+UpdateEventWeight는 이벤트들의 발생 확률(가중치)을 업데이트합니다.
+
+OccurEvent는 이벤트 발생 확률에 따라, 랜덤한 이벤트를 발생시킵니다.
+
+### DailyTask
+이벤트는 매일 0시를 기점으로 생성 여부가 결정됩니다.
+
+따라서 Timer에 의해 Broadcast되는 DailyTask함수를 가집니다.
+
+이 함수는 이벤트의 발생 확률을 결정하기 위해 Day값을 이용합니다.
+
+Day는 이벤트 EventOccurProbability의 인덱스가 되어, 확률 값을 가져옵니다.
+
+이벤트가 발생중일 때에는 추가적인 이벤트가 발생하지 않기 때문에, Day값이 증가하지 않습니다.
+
+### SimulateProbability
+이벤트는 정해진 발생 확률이 존재합니다.
+
+0~14일은 0%로, 이벤트가 발생하지 않습니다.
+
+이벤트의 발생 확률은 15일의 33.33%로 시작하여, 35일에 최대치인 100%가 됩니다.
+
+해당 발생 확률은 마지막 이벤트의 종료 시점에서 초기화됩니다.
+
+즉, 각각의 이벤트 사이에는 최소 14일의 공백기간이 존재합니다.
+
+공백 기간은 DailyTask에서 이벤트가 발생중일 때 Day값이 증가하지 않는 식으로 구현되어 있습니다.
+
+이벤트가 발생되었다면 Day카운터를 0으로 초기화하고, UpdateEventWeight와 OccurEvent함수를 호출합니다.
+
+### UpdateEventWeight
+각각의 이벤트는 발생 가중치가 존재합니다.
+
+[개별 이벤트의 가중치 / 모든 이벤트의 가중치의 합]이 특정 이벤트의 발생 확률이 됩니다.
+
+해당 가중치들은 게임 내 다른 요인(정책 등)에 따라 변화할 수 있기 때문에, 이벤트의 발생 전 업데이트가 필요합니다.
+
+해당 함수는 Event객체의 가중치를 점검하여, 가중치 배열에 대한 업데이트를 수행합니다.
+
+### OccurEvent
+이벤트의 발생이 호출되는 함수입니다.
+
+해당 함수는 가중치를 기반으로 이벤트를 선택하여, 지정된 Event를 발생시킵니다.
+
+또한, 이벤트의 지속 중에는 다른 이벤트가 발생될 수 없습니다.
+
+따라서 해당 함수는 Event의 발생과 동시에 해당 Event의 지속시간 값 만큼 EventPeriod값을 초기화합니다.
+
+해당 값은 DailyTask에 의해 감소합니다.
