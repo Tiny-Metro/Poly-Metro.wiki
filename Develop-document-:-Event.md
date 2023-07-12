@@ -15,20 +15,20 @@ Event는 EventManager와 Event로 구성됩니다.
 ### Begin play
 EventManager는 GameMode에 의해 게임 시작 시 레벨에 스폰됩니다.
 
-이 때, Event의 역할을 정하는 스크립트 파일을 읽어 초기화합니다.
+스폰 된 EventManager는 Lua스크립트 파일을 읽어 Event객체를 초기화 하여, 배열로 저장합니다.
 
-또한, 일일 확률 계산을 위해 DailyTask함수를 Timer의 Delegate에 Bind합니다.
+그 후 일일 확률 계산을 위해 DailyTask함수를 Timer의 Delegate에 Bind합니다.
 
 ### Game loop
 EventManager는 Timer에 의해 매일 0시에 이벤트 발생을 시뮬레이션 합니다.
 
 0시에 호출되는 함수는 DailyTask입니다. 이 함수는 상황에 따라 Day카운터를 조정합니다.
 
-이후 시뮬레이션은 DailyTask가 SimulateProbability를 호출하여 수행합니다.
+이후 DailyTask가 SimulateProbability를 호출하여 시뮬레이션을 수행합니다.
 
 호출된 SimulateProbability함수는 Day값을 기반으로 이벤트 발생을 시뮬레이션 합니다.
 
-이벤트가 발생되어야 하는 경우, 추가로 UpdateEventWeight와 OccurEvent함수를 호출합니다.
+이벤트가 발생되어야 하는 경우 UpdateEventWeight와 OccurEvent함수를 호출합니다.
 
 UpdateEventWeight는 이벤트들의 발생 확률(가중치)을 업데이트합니다.
 
@@ -70,9 +70,12 @@ Day는 이벤트 EventOccurProbability의 인덱스가 되어, 확률 값을 가
 해당 함수는 Event객체의 가중치를 점검하여, 가중치 배열에 대한 업데이트를 수행합니다.
 
 ### OccurEvent
-이벤트의 발생이 호출되는 함수입니다.
+이벤트의 발생을 수행하는 함수입니다.
 
-해당 함수는 가중치를 기반으로 이벤트를 선택하여, 지정된 Event를 발생시킵니다.
+해당 함수는 호출 시 아래 역할을 수행합니다
+
+* 가중치를 기반으로 이벤트를 선택하여 발생시킵니다.
+* 이벤트 UI등에 이벤트의 발생을 알리기 위해 EventOccurTask를 Broadcast합니다.
 
 또한, 이벤트의 지속 중에는 다른 이벤트가 발생될 수 없습니다.
 
