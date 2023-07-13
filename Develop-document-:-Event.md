@@ -77,8 +77,19 @@ Day는 이벤트 EventOccurProbability의 인덱스가 되어, 확률 값을 가
 * 가중치를 기반으로 이벤트를 선택하여 발생시킵니다.
 * 이벤트 UI등에 이벤트의 발생을 알리기 위해 EventOccurTask를 Broadcast합니다.
 
+발생한 이벤트는 EventLog구조체에 기록되어 EventManager의 배열 변수에 추가됩니다.
+
+추가되는 Log는 UI의 업데이트에 사용됩니다.
+
 또한, 이벤트의 지속 중에는 다른 이벤트가 발생될 수 없습니다.
 
 따라서 해당 함수는 Event의 발생과 동시에 해당 Event의 지속시간 값 만큼 EventPeriod값을 초기화합니다.
 
 해당 값은 DailyTask에 의해 감소합니다.
+
+### EventOccurTask
+이벤트의 발생에 대한 알림은 유저에게 UI의 형태로 제공되어야 합니다.
+
+EventOccurTask에는 Event UI의 업데이트 함수가 바인딩 되어있습니다.
+
+OccurEvent에서 EventOccurTask가 Broadcast되는 것으로, Event UI의 팝업 알림 및 리스트 업데이트 함수가 호출됩니다.
