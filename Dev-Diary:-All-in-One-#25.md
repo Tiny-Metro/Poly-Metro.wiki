@@ -12,7 +12,7 @@
 
 # TODO
 - 기획팀
-  - 툴팁 등장 방법
+  - [툴팁 등장 방법](https://github.com/Tiny-Metro/Tiny-Metro/issues/253)
   - 투자 미션 이벤트 내용의 모딩 영역 지정
   - 투자 미션, 가이드 라인, 통계 검토
 - 이재원: [통계 사용 방법 드레프트](https://github.com/orgs/Tiny-Metro/projects/2?pane=issue&itemId=34216863) 작성, 사운드
