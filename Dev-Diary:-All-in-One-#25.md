@@ -15,7 +15,7 @@
   - [툴팁 등장 방법](https://github.com/Tiny-Metro/Tiny-Metro/issues/253)
   - 투자 미션 이벤트 내용의 모딩 영역 지정
   - 투자 미션, 가이드 라인, 통계 검토
-- 이재원: [통계 사용 방법 드레프트](https://github.com/orgs/Tiny-Metro/projects/2?pane=issue&itemId=34216863) 작성, 사운드
+- 이재원: [통계 사용 방법 드래프트](https://github.com/orgs/Tiny-Metro/projects/2?pane=issue&itemId=34216863) 작성, 사운드
 - 김다은: 다리 및 터널 겹침, 노선 연장 시 새로운 터널 및 다리의 갯수가 부족 시 생기는 버그, 노선 조작 버그
 - 한윤재: 노선 연장, 레인 저장 마무리
 - 김경준: 카메라 코드 기능 수정
