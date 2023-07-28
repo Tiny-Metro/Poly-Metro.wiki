@@ -5,7 +5,7 @@
 # In Progress
 - 기획팀
   - 툴팁 문구 완성
-- 이재원: 통계 기능 구현(다른 UI와 통일성 있는 UI가 필요 + 역과 노선 관련 통계 수치 필요 -> [사용 방법 및 필요한 수치 드레프트](https://github.com/orgs/Tiny-Metro/projects/2?pane=issue&itemId=34216863)
+- 이재원: 통계 기능 구현(다른 UI와 통일성 있는 UI가 필요 + 역과 노선 관련 통계 수치 필요 -> [사용 방법 및 필요한 수치 드래프트](https://github.com/orgs/Tiny-Metro/projects/2?pane=issue&itemId=34216863)
 - 김다은: 중복된 노선 겹침 처리 및 조작
 - 한윤재: 레인 저장중
 - 김경준: 카메라 적용 후 기존 코드 수정중
