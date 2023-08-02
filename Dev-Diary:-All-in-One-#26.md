@@ -11,7 +11,7 @@
   - 이재원: 통계 정리
     - e.g) ![image](https://github.com/Tiny-Metro/Tiny-Metro/assets/50050003/e288550d-a804-4dd3-8b1c-a4b51afde7ea)
   - 김다은: 노선 핸들 조작, 버그 수정
-  - 한윤재: 
+  - 한윤재: 레인 저장 중
 
 # TODO
 - 기획팀
