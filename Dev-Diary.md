@@ -30,6 +30,7 @@
 - [Dev Diary : All in One #23](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary:-All-in-One-%2323)
 - [Dev Diary : All in One #24](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary:-All-in-One-%2324)
 - [Dev Diary : All in One #25](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary:-All-in-One-%2325)
+- [Dev Diary : All in One #26](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary:-All-in-One-%2326)
 
 ## Design
 - [Dev Diary : Design #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Design-%231)
