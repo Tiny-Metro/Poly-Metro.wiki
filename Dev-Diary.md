@@ -47,7 +47,8 @@
 - [Develop document : Investment](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Develop-document-:-Investment)
 - [Develop document : Save System](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Develop-document-:-Save-System)
 - [Develop document : Event](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Develop-document-:-Event)
-- [Develop document : Mod scripting](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide)
+### Moding
+- [Mod scripting guide : 개요 및 API](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide)
 ### Dev Diary
 - [Dev Diary : Develop #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Develop-%231)<br>
 ### etc
