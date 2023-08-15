@@ -233,3 +233,69 @@ Foo.TotalRepayInterestMoney
 
 - GetStationInfos()
   - 게임에 생성된 모든 역에 대한 정보를 받아옵니다.
+  - 배열로 구성되어 있습니다.
+```
+Foo = GetStationInfos()
+-- 배열의 번호와 노선의 번호는 일치하지 않습니다.
+-- 이하 코드는 배열의 0번째 역에 대한 정보입니다.
+Foo[0]
+-- 역의 고유한 Id값을 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[0].Id
+-- 역의 타입을 나타냅니다. 이하의 값을 가집니다.
+-- { Circle, Triangle, Rectangle, Cross, Rhombus, Oval, Diamond, Pentagon, Star, Fan }
+Foo[0].StationType
+-- 역이 소속된 노선의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[0].ServiceLaneCount
+-- 역을 이용한 총 승객의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[0].TotalUsingPassenger
+-- 역을 이용한 주간 승객의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[0].WeeklyUsingPassenger
+-- 역의 총 수익을 나타냅니다. 정수 값을 가집니다.
+Foo[0].TotalProfit
+-- 역의 주간 수익을 나타냅니다. 정수 값을 가집니다.
+Foo[0].WeeklyProfit
+-- 역의 불만도를 나타냅니다. 0 이상의 실수 값을 가집니다.
+Foo[0].Complain
+-- 역에서 열차에 탑승한 승객의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[0].GetOnPassengerCount
+-- 승객이 열차에 탑승할 때 까지 걸린 시간을 초 단위로 나타냅니다. 0 이상의 실수 값을 가집니다.
+Foo[0].TotalWaitTime
+-- 승객이 열차에 탑승할 때 까지 걸린 시간의 평균을 초 단위로 나타냅니다. 0 이상의 실수 값을 가집니다.
+Foo[0].AverageWaitTime
+-- 환승을 위해 역을 이용한 총 승객 수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[0].TotalTransferPassenger
+-- 환승을 위해 역을 이용한 주간 승객 수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[0].WeeklyTransferPassenger
+-- 역의 활성화 여부를 나타냅니다. { true, false }의 값을 가집니다.
+Foo[0].IsActive
+-- 역의 파괴 여부를 나타냅니다. { true, false }의 값을 가집니다.
+Foo[0].IsDestroyed
+-- 역의 업그레이드 여부를 나타냅니다. { true, false }의 값을 가집니다.
+Foo[0].IsUpgrade
+```
+
+- GetTrainInfos()
+  - 게임에 생성된 모든 열차에 대한 정보를 받아옵니다.
+  - 배열로 구성되어 있습니다.
+```
+Foo = GetTrainInfos()
+-- 배열의 번호와 열차의 번호는 일치하지 않습니다.
+-- 이하 코드는 배열의 0번째 열차에 대한 정보입니다.
+Foo[0]
+-- 열차의 고유한 Id값을 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[0].Id
+-- 열차가 운행중인 노선의 Id값을 나타냅니다. 1~8 사이의 정수 값을 가집니다.
+Foo[0].ServiceLaneId
+-- 열차의 타입을 나타냅니다. { Train, Subtrain }의 값을 가집니다.
+Foo[0].TrainType
+-- 열차가 동차인 경우, 열차가 보유한 객차의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+-- 열차가 객차인 경우, -1의 값을 가집니다.
+Foo[0].SubtrainCount
+-- 열차에 탑승한 총 승객의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[0].TotalPassenger
+-- 열차에 탑승한 주간 승객의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[0].WeeklyPassenger
+-- 열차가 드래그&드롭으로 옮겨진 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[0].ShiftCount
+-- 열차의 업그레이드 여부를 나타냅니다. { true, false }의 값을 가집니다.
+```
