@@ -15,7 +15,7 @@
 - 기획팀
   - 포토폴리오용 노션 작성
   - API 스크립팅
-- 이재원:
+- 이재원: 스크립팅 Doc 완성, 기타 버그 수정
 - 김다은: BridgeTunnel Save&Load 마무리, UI 레이아웃 및 회의, StartGame(SelectMap) 작업
 - 한윤재: 선택된 노선 UI와 연결
 - 김경준: 
