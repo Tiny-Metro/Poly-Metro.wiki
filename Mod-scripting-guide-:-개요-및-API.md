@@ -1,0 +1,235 @@
+# 개요
+투자 미션, 이벤트는 스크립팅을 통해 모딩이 가능합니다. <br>
+구현 및 상세한 내용은 아래 문서를 참고해주세요. <br>
+- [Develop document : Investment](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Develop-document-:-Investment)<br>
+- [Develop document : Event](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Develop-document-:-Event)<br>
+
+본 문서는 모드 스크립팅에 대한 가이드라인을 제공합니다.<br>
+
+***
+
+# 투자 미션, 이벤트 만들기
+## 1. 파일 추가하기
+한 개의 투자 미션, 이벤트는 한 개의 파일로 구성되어 있습니다.<br>
+각각의 파일이 위치한 경로는 다음과 같습니다.
+
+- 투자 미션
+> 게임 설치 폴더/Content/Script/Investment/
+- 이벤트
+> 게임 설치 폴더/Content/Script/Event/
+
+해당 경로에 추가하는 파일명은 다음과 같은 규칙을 따라야 합니다.<br>
+- 투자 미션
+> Investment.{ID}.lua
+- 이벤트
+> Event.{ID}.lua
+
+투자 미션, 이벤트의 ID값은 서로 중복을 허용합니다.<br>
+해당 파일 명의 ID는 0이 아닌 숫자로 시작하는, 4자리의 숫자여야만 합니다. (1000~9999사이의 값)<br>
+
+***
+
+## 2. 구조 살펴보기
+투자 미션, 이벤트는 Lua 코드를 스크립팅 하는 것으로 구현할 수 있습니다.<br>
+스크립트 파일의 구조는 각각 다음 문서에 서술되어 있습니다.<br>
+- 투자 미션
+> [Mod scripting guide : Investment](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide-:-Investment)
+- 이벤트
+> [Mod scripting guide : Event](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide-:-Event)
+
+***
+
+## 3. API
+PolyMetro는 모드 제작에 사용될 수 있는 여러 함수들을 제공합니다.<br>
+게임 내 컨텐츠의 카테고리에 따라, 사용할 수 있는 API는 아래와 같습니다.<br>
+
+### 보는 법
+API의 서술 방법에 대한 설명입니다.
+- {함수 이름}({입력 값})
+  - {함수에 대한 설명}
+```
+-- 함수의 호출 예시
+-- 입력 값에 대한 예시
+Foo = {호출 코드}({입력 값})
+-- 함수의 코드 및 값에 대한 설명
+Foo.{값 이름}
+-- 함수의 코드 및 값에 대한 설명
+Foo.{값 이름}
+```
+
+### 공용
+투자 미션 및 이벤트에서 모두 사용될 수 있는 API입니다.
+- GetTimestamp()
+  - 게임 내 시간에 관련된 정보를 받아옵니다.
+```
+Foo = GetTimestamp()
+-- 현재 일자를 나타냅니다. 양의 정수의 형태로 제공됩니다.
+Foo.Date
+-- 현재 요일을 나타냅니다. { Monday, Tuesday ... Sunday } 의 값을 가집니다.
+Foo.DayoftheWeek
+-- 현재 주차를 나타냅니다. 양의 정수의 형태로 제공됩니다.
+Foo.Week
+```
+
+- GetPolicyData()
+  - 정책 상황에 대한 정보를 받아옵니다.
+```
+Foo = GetPolicyData()
+-- 현재 서비스 단계 값을 나타냅니다. 1~5사이의 정수 값을 가집니다.
+Foo.ServiceLevel
+-- 노약자석의 활성화 여부를 나타냅니다. { true, false } 의 값을 가집니다.
+Foo.IsPrioritySeat
+-- CCTV의 활성화 여부를 나타냅니다. { true, false } 의 값을 가집니다.
+Foo.IsCCTV
+-- 엘리베이터의 활성화 여부를 나타냅니다. { true, false } 의 값을 가집니다.
+Foo.IsElevator
+-- 자전거 승차 활성화 여부를 나타냅니다.  { true, false } 의 값을 가집니다.
+Foo.IsBicycle
+-- 환승 시스템 활성화 여부를 나타냅니다.  { true, false } 의 값을 가집니다.
+Foo.IsTransfer
+```
+
+- GetDefaultStatistics()
+  - 통계 개요에서 확인할 수 있는 정보를 받아옵니다.
+```
+Foo = GetDefaultStatistics()
+-- 총 탑승 승객 수를 나타냅니다.  0 이상의 정수 값을 가집니다.
+Foo.TotalArrivePassenger
+-- 주간 탑승 승객 수를 나타냅니다.  0 이상의 정수 값을 가집니다.
+Foo.WeeklyArrivePassenger
+-- 총 수익을 나타냅니다.  0 이상의 정수 값을 가집니다.
+Foo.TotalIncome
+-- 주간 수익을 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.WeeklyIncome
+-- 총 지출을 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalSpending
+-- 주간 지출을 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.WeeklySpending
+-- 불만도 평균을 나타냅니다. 0 이상의 실수 값을 가집니다.
+Foo.AverageComplain
+-- 활성화된 역의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.ServiceStationCount
+-- 업그레이드 된 역의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.UpgradeStationCount
+```
+
+- GetLaneStatistics()
+  - 노선과 관련된 공통된 정보를 받아옵니다.
+```
+Foo = GetLaneStatistics()
+-- 활성화된 노선의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalLaneCount
+-- 노선의 수정, 삭제 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalModifyAndDeleteCount
+```
+
+- GetLaneDetailStatistics()
+  - 개별 노선과 관련된 정보를 받아옵니다.
+  - 배열로 구성되어 있습니다.
+```
+Foo = GetLaneDetailStatistics()
+-- 배열의 번호는 노선의 번호와 일치합니다.
+-- 이하 코드는 1호선에 대한 정보입니다.
+Foo[1]
+-- 총 탑승 승객 수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[1].TotalArrivePassenger
+-- 주간 탑승 승객 수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[1].WeeklyArrivePassenger
+-- 노선의 총 수익을 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[1].TotalProfit
+-- 노선의 주간 수익을 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[1].WeeklyProfit
+-- 노선이 사용하고 있는 다리의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[1].UsingBridgeCount
+-- 노선이 사용하고 있는 터널의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[1].UsingTunnelCount
+-- 노선이 보유하고 있는 환승 역의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[1].TransferStationCount
+-- 노선이 운영되고 있는 역의 숫자를 나타냅니다. 1 이상의 정수 값을 가집니다.
+Foo[1].ServiceStationCount
+-- 노선의 수정, 축소 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[1].TotalModifyAndReduceCount
+-- 노선이 운영되고 있는 역의 평균 불만도를 나타냅니다. 0 이상의 실수 값을 가집니다.
+Foo[1].AverageComplain
+-- 노선에서 운행중인 동차와 객차의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo[1].ServiceTrainAndSubtrainCount
+-- 노선의 순환선 여부를 나타냅니다. { true, false }의 값을 가집니다.
+Foo[1].IsCircularLane
+```
+
+- GetShopStatistics()
+  - 상점과 관련된 정보를 받아옵니다.
+```
+Foo = GetShopStatistics()
+-- 상점에서 사용된 금액을 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalUsingMoney
+-- 상점의 총 구매 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalPurchaseCount
+```
+
+- GetTrainStatistics()
+  - 동차와 관련된 기본적인 정보를 받아옵니다.
+```
+Foo = GetTrainStatistics()
+-- 동차의 구매 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalPurchaseCount
+-- 동차의 총 배치 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalPlacementCount
+-- 동차가 드래그&드롭으로 이동된 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalShiftCount
+-- 동차가 회수된 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalRetrievalCount
+-- 동차가 업그레이드 된 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+```
+
+- GetSubtrainStatistics()
+  - 객차와 관련된 기본적인 정보를 받아옵니다.
+```
+Foo = GetSubtrainStatistics()
+-- 객차의 구매 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalPurchaseCount
+-- 객차의 총 배치 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalPlacementCount
+-- 객차가 드래그&드롭으로 이동된 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalShiftCount
+-- 객차가 회수된 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalRetrievalCount
+-- 객차가 업그레이드 된 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+```
+
+- GetBridgeStatistics()
+  - 다리와 관련된 기본적인 정보를 받아옵니다.
+```
+Foo = GetBridgeStatistics()
+-- 다리의 구매 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalPurchaseCount
+-- 다리의 배치 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalPlacementCount
+```
+
+- GetTunnelStatistics()
+  -  터널과 관련된 기본적인 정보를 받아옵니다.
+```
+Foo = GetTunnelStatistics()
+-- 터널의 구매 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalPurchaseCount
+-- 터널의 배치 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalPlacementCount
+```
+
+- GetBankStatistics()
+  - 은행과 관련된 정보를 받아옵니다.
+```
+Foo = GetBankStatistics()
+-- 이용중인 대출 상품의 갯수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalUsingLoanCount
+-- 총 상환 대출금을 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalRepayCount
+-- 지금까지 대출한 금액의 총량을 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalLoanMoeny
+-- 총 납부 이자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+Foo.TotalRepayInterestMoney
+```
+
+- GetStationInfos()
+  - 게임에 생성된 모든 역에 대한 정보를 받아옵니다.
