@@ -18,7 +18,7 @@
 - 이재원: 스크립팅 Doc 완성, 기타 버그 수정
 - 김다은: BridgeTunnel Save&Load 마무리, UI 레이아웃 및 회의, StartGame(SelectMap) 작업
 - 한윤재: 선택된 노선 UI와 연결
-- 김경준: 
+- 김경준: 카메라 풀리퀘 올리기, 문서 작성 
 
 다음 회의 투표로 결정
 # Participants
