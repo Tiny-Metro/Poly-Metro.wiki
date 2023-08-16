@@ -1,4 +1,3 @@
-**현재 작성중입니다.**
 # 개요
 본 문서는 이벤트의 모딩에 사용되는 스크립트 파일의 구조를 설명합니다.
 
@@ -75,4 +74,5 @@ Event가 발생했을 시 미치는 영향을 지정하는 함수입니다.<br>
 확률 조정과 같은 효과의 경우, 이벤트가 종료될 시 자동으로 기존 상태로 돌아갑니다.
 
 # 샘플 코드
-다음 문서는 Event의 스크립팅에 관련된 샘플 코드를 첨부하고 있습니다.
+다음 문서는 Lua스크립팅에 관련된 샘플 코드를 첨부하고 있습니다.
+[Mod scripting guide : Sample code](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide-:-Sample-code)
