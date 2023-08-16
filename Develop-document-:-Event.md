@@ -5,7 +5,9 @@
 ## 기능
 이벤트는 유저에 의해 추가, 변경(모딩) 이 가능한 시스템입니다.
 
-기본적인 사항은 [Document: 정책과 이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%A0%95%EC%B1%85%EA%B3%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8)에 기되어 있습니다.
+기본적인 사항은 다음 문서들에 기술되어 있습니다.
+- [Document: 정책과 이벤트](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%A0%95%EC%B1%85%EA%B3%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8)
+- [Mod scripting guide : 개요 및 API](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide-:-%EA%B0%9C%EC%9A%94-%EB%B0%8F-API)
 
 ## 개발 : EventManager
 Event는 EventManager와 Event로 구성됩니다.
@@ -45,6 +47,12 @@ Day는 이벤트 EventOccurProbability의 인덱스가 되어, 확률 값을 가
 
 이벤트가 발생중일 때에는 추가적인 이벤트가 발생하지 않기 때문에, Day값이 증가하지 않습니다.
 
+현재 이벤트의 발생 여부를 확인하는 것은 EventPeriod 변수를 이용합니다.
+
+해당 변수는 Event시작 시, 이벤트 진행 기간만큼 초기화되며, DailyTask에서 1씩 감소됩니다.
+
+또한, 해당 변수가 0이하일 때 즉, 이벤트가 발생중이지 않을 때에는 EventEndTask를 Broadcast합니다.
+
 ### SimulateProbability
 이벤트는 정해진 발생 확률이 존재합니다.
 
@@ -75,6 +83,7 @@ Day는 이벤트 EventOccurProbability의 인덱스가 되어, 확률 값을 가
 해당 함수는 호출 시 아래 역할을 수행합니다
 
 * 가중치를 기반으로 이벤트를 선택하여 발생시킵니다.
+* EventPeriod를 초기화하여 이벤트 지속 기간을 설정합니다.
 * 이벤트 UI등에 이벤트의 발생을 알리기 위해 EventOccurTask를 Broadcast합니다.
 
 발생한 이벤트는 EventLog구조체에 기록되어 EventManager의 배열 변수에 추가됩니다.
@@ -93,3 +102,10 @@ Day는 이벤트 EventOccurProbability의 인덱스가 되어, 확률 값을 가
 EventOccurTask에는 Event UI의 업데이트 함수가 바인딩 되어있습니다.
 
 OccurEvent에서 EventOccurTask가 Broadcast되는 것으로, Event UI의 팝업 알림 및 리스트 업데이트 함수가 호출됩니다.
+
+### EventEndTask
+이벤트는 게임 내 시스템의 확률 및 가중치에 변동을 줍니다.
+
+해당 변동은 지정 기간만 작동하고, 이벤트가 활성화중이 아닐 때에는 0의 값을 가집니다.
+
+따라서 이벤트가 활성화 중이 아닐 때 EventEndTask를 지속적으로 Broadcast하여 이벤트에 의한 변동값을 초기화시킵니다.
