@@ -4,10 +4,16 @@
 
 # 코드 본문 (Event.0000.lua)
 ```
-Data = {}
-Data.title = 'Title'
-Data.message = 'Message'
-Data.period = 0
+-- Event data
+function EventData()
+    Data = {}
+    Data.title = 'Title'
+    Data.flavor_text = 'Flavor text'
+    Data.message = 'Event message'
+    Data.period = 0
+    
+    return Data
+end
 
 -- Event occur weight
 function Weight()
@@ -17,32 +23,36 @@ end
 -- Event start (event effect)
 function Start()
 end
-
-return Data
 ```
 위 스크립트는 Event.0000.lua파일의 코드입니다.<br>
 이후 참조에 용이하도록, 샘플의 목적으로 배치했습니다.<br>
 이벤트는 위 스크립트를 수정, 추가하는 것으로 구현됩니다.<br>
 각 스크립트를 조금 더 작게 나누어 살펴보도록 하겠습니다.
 
-## Data
-스크립트 중 Data 항목입니다.
+## EventData
+스크립트 중 EventData 항목입니다.
 ```
-Data - { }
-Data.title = 'Title'
-Data.message = 'Message'
-Data.Period = 0
--- 중략
-return Data
+-- Event data
+function EventData()
+    Data = {}
+    Data.title = 'Title'
+    Data.flavor_text = 'Flavor text'
+    Data.message = 'Event message'
+    Data.period = 0
+    
+    return Data
+end
 ```
 Data의 각 속성은 다음과 같은 역할을 수행합니다.
 - Data.title
   - 이벤트의 제목을 나타냅니다.
+- Data.flavor_text
+  - 이벤트의 플레이버 텍스트를 나타냅니다.
 - Data.message
   - 이벤트의 효과를 설명하는 텍스트를 나타냅니다.
 - Data.period
   - 이벤트의 지속 기간을 나타냅니다.
-위 속성들과 텍스트는 UI에 노출되는 설명이며, 실제 기능과는 무관합니다.<br>
+위 속성들과 텍스트 중 period를 제외하면 UI에 노출되는 설명이며, 실제 기능과는 무관합니다.<br>
 위 설명들에 맞춰 아래 함수들을 구현해야 투자 미션의 추가가 완료됩니다.
 
 ## Weight
