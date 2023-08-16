@@ -50,6 +50,9 @@
 - [Develop document : Event](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Develop-document-:-Event)
 ### Moding
 - [Mod scripting guide : 개요 및 API](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide-:-%EA%B0%9C%EC%9A%94-%EB%B0%8F-API)
+- [Mod scripting guide : Investment](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide-:-Investment)
+- [Mod scripting guide : Event](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide-:-Event)
+- [Mod scripting guide : Sample code](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide-:-Sample-code)
 ### Dev Diary
 - [Dev Diary : Develop #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Develop-%231)<br>
 ### etc
