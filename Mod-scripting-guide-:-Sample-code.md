@@ -1,7 +1,27 @@
 # 개요
 본 문서는 Lua스크립팅에 도움이 될 수 있는, 몇 가지의 예제를 서술하고 있습니다.
 
-# Event::EventData
+# 조건문
+## 특정 값을 검사하기
+```
+function Process()
+    timestamp = GetTimestamp()
+    if timestamp.Date > 5 then
+        return success
+    elseif timestamp.Date < 2 then
+        return fail
+    else
+        return continue
+    end
+end
+```
+조건문을 사용하는 예제 코드입니다.<br>
+위 코드를 투자 미션에 적용할 경우 다음과 같은 조건이 충족됩니다.<br>
+- 현재 날짜가 5일을 넘었을 경우 투자 미션이 성공합니다.
+- 현재 날짜가 2일을 넘지 못 했을 경우 투자 미션이 실패합니다.
+- 그 외의 경우 투자 미션을 계속 진행합니다.
+
+# 랜덤 함수
 ## 텍스트 여러 종류로 나누기
 ```
 -- Event data
