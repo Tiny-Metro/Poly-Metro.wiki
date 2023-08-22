@@ -58,6 +58,7 @@
 - [Dev Diary : Develop #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Develop-%231)<br>
 ### etc
 - [Optimization ideas](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Optimization-ideas)
+- [카메라 사용법](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A1%B0%EC%9E%91%EB%B2%95-%EB%B0%8F-%EA%B0%92-%EB%B3%80%EA%B2%BD%ED%95%98%EB%8A%94-%EB%B2%95)
 
 ## Document
 - [Document: 게임화면](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1)
