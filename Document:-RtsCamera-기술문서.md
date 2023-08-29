@@ -4,7 +4,7 @@
 
 **이 함수는 클래스의 생성자로, 인스턴스가 만들어질 때 한 번만 호출됩니다. 이 생성자에서는 필요한 컴포넌트를 초기화하고 설정합니다.**
 
-이 생성자는 **`ARtsCamera`** 클래스의 인스턴스를 초기화하는 역할을 합니다. 이 생성자에서는 카메라의 구성 요소들을 생성하고 초기화합니다.:
+이 생성자는 **`ARtsCamera`** 클래스의 인스턴스를 초기화하는 역할을 합니다. 이 생성자에서는 카메라의 구성 요소들을 생성하고 초기화합니다.
 
 - **`CustomCollisionComponent`**: 구체 충돌 컴포넌트를 생성하고 초기화합니다. 이 컴포넌트는 카메라의 충돌 체크와 움직임에 사용됩니다. 여기서 CustomCollisionComponent는 USphereComponent 타입으로 생성되며, "RtsCamera_CollisionComponent0"이라는 이름을 갖습니다. 이 컴포넌트는 카메라가 어떻게 충돌할 것인지 정합니다. 충돌 컴포넌트가 구 형태이고 그 반경은 100 유닛으로 설정되어있습다.
 - **`MovementComponent`**: 이 컴포넌트는 카메라의 움직임을 제어하는 데 사용됩니다. UFloatingPawnMovement 타입의 Movement Component를 생성하고 초기화 합니다. 이름은 "RtsCameran_MovementComponen0" 입니다.
@@ -16,8 +16,7 @@
 
 이 함수는 플레이어의 입력 컴포넌트에 입력 바인딩을 설정하는 역할을 합니다. **`InputComponent`** 매개변수를 통해 플레이어의 입력 컴포넌트를 받아온 후, 다양한 입력 축과 액션을 바인딩합니다. 이 함수를 통해 마우스 휠 입력, 카메라 회전 모드 활성화 및 비활성화 액션을 설정합니다.
 
-- BindAxis로 마우스 휠을 줌인 함수에 바인딩 하였고
-- BindAction으로 마우스 오른쪽 버튼을 눌렀을 때 함수 EngageRotation으로 회전모드가 활성화되게 하였고 떼었을 DisEngageRotation으로 회전모드가 비활성화되게 만들었습니다.
+- BindAxis로 마우스 휠을 줌인 함수에 바인딩 하였고,BindAction으로 마우스 오른쪽 버튼을 눌렀을 때 함수 EngageRotation으로 회전모드가 활성화되게 하였고 떼었을 DisEngageRotation으로 회전모드가 비활성화되게 만들었습니다.
 
 ### **ARtscamera::Tick**
 
