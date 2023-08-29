@@ -4,7 +4,7 @@
 
 **이 함수는 클래스의 생성자로, 인스턴스가 만들어질 때 한 번만 호출됩니다. 이 생성자에서는 필요한 컴포넌트를 초기화하고 설정합니다.**
 
-이 생성자는 **`ARtsCamera`** 클래스의 인스턴스를 초기화하는 역할을 합니다. 이 생성자에서는 카메라의 구성 요소들을 생성하고 초기화합니다. 주요 작업은 다음과 같습니다:
+이 생성자는 **`ARtsCamera`** 클래스의 인스턴스를 초기화하는 역할을 합니다. 이 생성자에서는 카메라의 구성 요소들을 생성하고 초기화합니다.:
 
 - **`CustomCollisionComponent`**: 구체 충돌 컴포넌트를 생성하고 초기화합니다. 이 컴포넌트는 카메라의 충돌 체크와 움직임에 사용됩니다. 여기서 CustomCollisionComponent는 USphereComponent 타입으로 생성되며, "RtsCamera_CollisionComponent0"이라는 이름을 갖습니다. 이 컴포넌트는 카메라가 어떻게 충돌할 것인지 정합니다. 충돌 컴포넌트가 구 형태이고 그 반경은 100 유닛으로 설정되어있습다.
 - **`MovementComponent`**: 이 컴포넌트는 카메라의 움직임을 제어하는 데 사용됩니다. UFloatingPawnMovement 타입의 Movement Component를 생성하고 초기화 합니다. 이름은 "RtsCameran_MovementComponen0" 입니다.
