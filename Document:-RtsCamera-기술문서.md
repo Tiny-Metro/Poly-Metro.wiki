@@ -14,9 +14,9 @@
 
 이 함수는 플레이어의 입력 컴포넌트에 입력 바인딩을 설정하는 역할을 합니다. **`InputComponent`** 매개변수를 통해 플레이어의 입력 컴포넌트를 받아온 후, 다양한 입력 축과 액션을 바인딩합니다. 이 함수를 통해 마우스 휠 입력, 카메라 회전 모드 활성화 및 비활성화 액션을 설정합니다.
 
-BindAxis로 마우스 휠을 줌인 함수에 바인딩 하였고
+- BindAxis로 마우스 휠을 줌인 함수에 바인딩 하였고
 
-BindAction으로 마우스 오른쪽 버튼을 눌렀을 때 함수 EngageRotation으로 회전모드가 활성화되게 하였고 떼었을 DisEngageRotation으로 회전모드가 비활성화되게 만들었습니다.
+- BindAction으로 마우스 오른쪽 버튼을 눌렀을 때 함수 EngageRotation으로 회전모드가 활성화되게 하였고 떼었을 DisEngageRotation으로 회전모드가 비활성화되게 만들었습니다.
 
 ### **ARtscamera::Tick**
 
