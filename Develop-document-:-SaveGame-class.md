@@ -30,6 +30,8 @@
 ## Shop
 
 ## Policy
+- FPolicyData PolicyData
+  - 현재 설정된 정책
 
 ## StatisticsManager
 
