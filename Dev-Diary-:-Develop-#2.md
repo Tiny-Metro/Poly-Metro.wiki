@@ -24,7 +24,7 @@
 - project-targethardware을 안드로이드로 설정 후 restart
    - 오류 시 "adb start-server"
 - 언리얼 엔진 서울 맵에서 play 옆 옵션에서 "Quick Launch"에 안드로이드 번트 클릭
-- 대략 5분 소요 후 모바일에서 실행 가능
+- 대략 5분 소요 후 앱이 생성된 후 실행 가능
 
 ***
 # Participants
