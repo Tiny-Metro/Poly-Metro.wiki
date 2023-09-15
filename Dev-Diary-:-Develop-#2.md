@@ -2,13 +2,28 @@
 - 모바일(안드로이드) 환경 세팅
 
 # InProgress
+## 사전 준비
+설치 및 버전 준비
+- Android debug bridge (ADB) 1.0.41
+- Android studio 4.0
+- Java 1.8.0_371
+- Android sdk 30.0.3
+- Android ndk r21e
+- PC와 모바일 기기 연결 케이블
+
 ## 준비 단계
 - 안드로이드 개발자 모드 on, 개발자 옵션에서 usb 디버깅도 on
 - 핸드폰(안드로이드)과 컴퓨터와 연결, "핸드폰 rsa 허용"(보안 허가)
 - cmd창에 "adb devices"로 연결 확인(?????????? device가 나와야 함)
   - 완료 후 cmd창을 꺼도 무관
 - 탐색기에서 "%NDKROOT%"를 검색
-- 안드로이드 스튜디오의 설정에서 
+- 안드로이드 스튜디오의 설정에서 sdk tool탭에서 package 30.0.3으로, 29.0.2, 28.0.3, 24.0.0, ndk는 24.0.8.., , sdk command-line은 9.0이하 전부, Intel x86 을 설치
+- 환경 변수의 사용자 변수에 변수 이름을 ANDROID_HOME 값을 "(전략)\Local\Android\Sdk" 추가, 변수 이름을 NDKROOT 값을 "(전략)\Local\Android\\NDK" 추가
+- java 
+- 언리얼 엔진 현 프로젝트에서 프로젝트 세팅 > 플렛폼 > 안드로이드에서 minimum sdk level을 24로 변경 , Bulid의 support bool 칸 , 안드로이드 sdk에서 "location Android SDK"와 "location Android NDK"에 각각 부여
+- project-targethardware을 안드로이드로 설정 후 restart
+   - 오류 시 "adb start-server"
+- 언리얼 엔진 서울 맵에서 play 옆 옵션에서 "quick launch"에 빌드 번호
 
 # TODO
 
