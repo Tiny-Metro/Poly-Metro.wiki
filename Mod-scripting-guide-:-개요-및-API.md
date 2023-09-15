@@ -6,8 +6,6 @@
 
 본 문서는 모드 스크립팅에 대한 가이드라인을 제공합니다.<br>
 
-***
-
 # 투자 미션, 이벤트 만들기
 ## 파일 추가하기
 한 개의 투자 미션, 이벤트는 한 개의 파일로 구성되어 있습니다.<br>
@@ -27,8 +25,6 @@
 투자 미션, 이벤트의 ID값은 서로 중복을 허용합니다.<br>
 해당 파일 명의 ID는 0이 아닌 숫자로 시작하는, 4자리의 숫자여야만 합니다. (1000~9999사이의 값)<br>
 
-***
-
 # 구조 살펴보기
 투자 미션, 이벤트는 Lua 코드를 스크립팅 하는 것으로 구현할 수 있습니다.<br>
 스크립트 파일의 구조는 각각 다음 문서에 서술되어 있습니다.<br>
@@ -36,8 +32,6 @@
 > [Mod scripting guide : Investment](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide-:-Investment)
 - 이벤트
 > [Mod scripting guide : Event](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide-:-Event)
-
-***
 
 # API
 PolyMetro는 모드 제작에 사용될 수 있는 여러 함수들을 제공합니다.<br>
@@ -68,6 +62,8 @@ Foo = GetMapName()
 - 설정 언어가 한글일 경우, 한글 이름을 반환합니다. (서울, 런던... )
 - 설정 언어가 영어일 경우, 영어 이름을 반환합니다. (Seoul, London... )
 
+***
+
 ### GetTimestamp()
 - 게임 내 시간에 관련된 정보를 받아옵니다.
 ```
@@ -79,6 +75,8 @@ Foo.Week
 - Date : 현재 일자를 나타냅니다. 양의 정수 형태로 제공됩니다.
 - DayoftheWeek : 현재 요일을 나타냅니다. { Monday, Tuesday ... Sunday } 의 값을 가집니다.
 - Week : 현재 주차를 나타냅니다. 양의 정수의 형태로 제공됩니다.
+
+***
 
 ### GetPolicyData()
 - 정책 상황에 대한 정보를 받아옵니다.
@@ -97,6 +95,8 @@ Foo.IsTransfer
 - IsElevator : 엘리베이터의 활성화 여부를 나타냅니다. { true, false } 의 값을 가집니다.
 - IsBicycle : 자전거 승차 활성화 여부를 나타냅니다.  { true, false } 의 값을 가집니다.
 - IsTransfer : 환승 시스템 활성화 여부를 나타냅니다.  { true, false } 의 값을 가집니다.
+
+***
 
 ### GetDefaultStatistics()
 - 통계 개요에서 확인할 수 있는 정보를 받아옵니다.
@@ -122,6 +122,8 @@ Foo.UpgradeStationCount
 - ServiceStationCount : 활성화된 역의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
 - UpgradeStationCount : 업그레이드 된 역의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
 
+***
+
 ### GetLaneStatistics()
 - 노선과 관련된 공통된 정보를 받아옵니다.
 ```
@@ -131,6 +133,8 @@ Foo.TotalModifyAndDeleteCount
 ```
 - TotalLaneCount : 활성화된 노선의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
 - TotalModifyAndDeleteCount : 노선의 수정, 삭제 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+
+***
 
 ### GetLaneDetailStatistics()
 - 개별 노선과 관련된 정보를 받아옵니다.
@@ -165,6 +169,8 @@ Foo[1].IsCircularLane
 - ServiceTrainAndSubtrainCount : 노선에서 운행중인 동차와 객차의 숫자를 나타냅니다. 0 이상의 정수 값을 가집니다.
 - IsCircularLane : 노선의 순환선 여부를 나타냅니다. { true, false }의 값을 가집니다.
 
+***
+
 ### GetShopStatistics()
 - 상점과 관련된 정보를 받아옵니다.
 ```
@@ -174,6 +180,8 @@ Foo.TotalPurchaseCount
 ```
 - TotalUsingMoney : 상점에서 사용된 금액을 나타냅니다. 0 이상의 정수 값을 가집니다.
 - TotalPurchaseCount : 상점의 총 구매 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+
+***
 
 ### GetTrainStatistics()
 - 동차와 관련된 기본적인 정보를 받아옵니다.
@@ -191,6 +199,8 @@ Foo.TotalUpgradeCount
 - TotalRetrievalCount : 동차가 회수된 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
 - TotalUpgradeCount : 동차가 업그레이드 된 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
 
+***
+
 ### GetSubtrainStatistics()
 - 객차와 관련된 기본적인 정보를 받아옵니다.
 ```
@@ -207,6 +217,8 @@ Foo.TotalUpgradeCount
 - TotalRetrievalCount : 객차가 회수된 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
 - TotalUpgradeCount : 객차가 업그레이드 된 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
 
+***
+
 ### GetBridgeStatistics()
 - 다리와 관련된 기본적인 정보를 받아옵니다.
 ```
@@ -217,6 +229,8 @@ Foo.TotalPlacementCount
 - TotalPurchaseCount : 다리의 구매 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
 - TotalPlacementCount : 다리의 배치 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
 
+***
+
 ### GetTunnelStatistics()
 -  터널과 관련된 기본적인 정보를 받아옵니다.
 ```
@@ -226,6 +240,8 @@ Foo.TotalPlacementCount
 ```
 - TotalPurchaseCount : 터널의 구매 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
 - TotalPlacementCount : 터널의 배치 횟수를 나타냅니다. 0 이상의 정수 값을 가집니다.
+
+***
 
 ### GetBankStatistics()
 - 은행과 관련된 정보를 받아옵니다.
@@ -240,6 +256,8 @@ Foo.TotalRepayInterestMoney
 - TotalRepayMoney : 지금까지 상환한 대출금을 나타냅니다. 0 이상의 정수 값을 가집니다.
 - TotalLoanMoney : 지금까지 대출한 금액의 총량을 나타냅니다. 0 이상의 정수 값을 가집니다.
 - TotalRepayInterestMoney : 지금까지 납부한 총 이자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+
+***
 
 ### GetStationInfos()
 - 게임에 생성된 모든 역에 대한 정보를 받아옵니다.
@@ -283,6 +301,8 @@ Foo[0].IsUpgrade
 - IsDestroyed : 역의 파괴 여부를 나타냅니다. { true, false }의 값을 가집니다.
 - IsUpgrade : 역의 업그레이드 여부를 나타냅니다. { true, false }의 값을 가집니다.
 
+***
+
 ### GetTrainInfos()
 - 게임에 생성된 모든 열차에 대한 정보를 받아옵니다.
 - 배열로 구성되어 있습니다.
@@ -323,6 +343,8 @@ AddIncome(100)
 - 수익에 반영됩니다.
 - 정수 값만 허용됩니다.
 
+***
+
 ### AddMoney(Money)
 - 소지금을 증가/감소시킵니다.
 - 수익에 반영되지 않습니다.
@@ -332,6 +354,8 @@ AddMoney(100)
 - 100의 소지금을 증가시키는 코드입니다.
 - 수익에 반영되지 않습니다.
 - 정수 값만 허용됩니다.
+
+***
 
 ### AddItem(Item, Amount)
 - 특정 아이템을 증가시키는 코드입니다.
@@ -357,6 +381,8 @@ AddStation(3)
 - 역을 3개 생성하는 코드입니다.
 - 0 이상의 정수 값만 허용됩니다.
 
+***
+
 ### DestroyStation(Amount)
 - 역을 파괴하는 코드입니다.
 - Amount의 값 만큼 생성된 역 중 랜덤으로 파괴됩니다.
@@ -367,6 +393,8 @@ DestroyStation(3)
 ```
 - 3개의 역을 파괴하는 코드입니다.
 - 0 이상의 정수 값만 허용됩니다.
+
+***
 
 ### AddPassengerSpawnProbability(Rate)
 - 승객의 생성 확률을 증가/감소시키는 코드입니다.
@@ -379,6 +407,8 @@ AddPassengerSpawnProbability(0.1)
 - 실수 값만 허용됩니다.
 - 음수의 경우 확률이 감소됩니다.
 
+***
+
 ### AddPassengerSpawnProbabilityByType(Type, Rate)
 - 특정 역을 목표로 하는 승객의 생성 확률을 증가/감소시키는 코드입니다.
 - Rate 값 만큼 특정 역의 가중치에 합적용 됩니다.
@@ -390,6 +420,8 @@ AddPassengerSpawnProbabilityByType(Star, 1.0)
 - 실수 값만 허용됩니다.
 - 음수의 경우 가중치가 감소됩니다.
 
+***
+
 ### ScaleComplain(Factor)
 - 역의 불만도를 변화시키는 코드입니다.
 - Factor값 만큼 곱해집니다.
@@ -399,6 +431,8 @@ ScaleComplain(0.8)
 ```
 - 역의 불만도를 20% 감소시키는 코드입니다.
 - 0 이상의 실수 값만 허용됩니다.
+
+***
 
 ### AddComplainIncreaseRate(Rate)
 - 역의 불만도 증가량을 변화시키는 코드입니다.
