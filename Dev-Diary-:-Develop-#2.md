@@ -32,6 +32,7 @@
 * [yoon-H](https://github.com/yoon-H)
 * [KimDa99](https://github.com/KimDa99)
 * [AzureSoda](https://github.com/AzureSoda)
+* [seong0929](https://github.com/seong0929)
 
 # Date
  2023.9.15
