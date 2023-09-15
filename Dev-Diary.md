@@ -58,8 +58,9 @@
 - [Mod scripting guide : Event](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide-:-Event)
 - [Mod scripting guide : Sample code](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide-:-Sample-code)
 ### Dev Diary
-- [Dev Diary : Develop #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Develop-%231)<br>
+- [Dev Diary : Develop #1](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Develop-%231)
 - [Dev Diary : Develop #2](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Dev-Diary-:-Develop-%232)
+
 ### etc
 - [Optimization ideas](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Optimization-ideas)
 - [카메라 사용법](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A1%B0%EC%9E%91%EB%B2%95-%EB%B0%8F-%EA%B0%92-%EB%B3%80%EA%B2%BD%ED%95%98%EB%8A%94-%EB%B2%95)
