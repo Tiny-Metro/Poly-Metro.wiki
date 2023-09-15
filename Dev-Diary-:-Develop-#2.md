@@ -23,10 +23,8 @@
 - 언리얼 엔진 현 프로젝트에서 프로젝트 세팅 > 플렛폼 > 안드로이드에서 minimum sdk level을 24로 변경 , Bulid의 support bool 칸 , 안드로이드 sdk에서 "location Android SDK"와 "location Android NDK"에 각각 부여
 - project-targethardware을 안드로이드로 설정 후 restart
    - 오류 시 "adb start-server"
-- 언리얼 엔진 서울 맵에서 play 옆 옵션에서 "quick launch"에 빌드 번호
-
-# TODO
-
+- 언리얼 엔진 서울 맵에서 play 옆 옵션에서 "Quick Launch"에 안드로이드 번트 클릭
+- 대략 5분 소요 후 모바일에서 실행 가능
 
 ***
 # Participants
