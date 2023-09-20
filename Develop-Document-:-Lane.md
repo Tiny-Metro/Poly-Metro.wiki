@@ -82,7 +82,7 @@ ExtendLane에서는 IsPlacementValid와 Is Handle Editing 변수로 AddStationSt
 
 노선 축소/삭제를 할 때 열차가 그 구간을 지나갈 때 바로 삭제된다면 문제가 발생합니다.
 
-하여, 위의 경우 해당 구간을 삭제될 구간으로 만들고 열차가 지나가면 처리합니다.
+그래서 위의 경우 해당 구간을 삭제될 구간으로 만들고 열차가 지나가면 처리합니다.
 
 역을 저장하는 StatonPoint 배열에서는 즉시 역을 지우고, 지우기 전 값을 따로 StationPointBeforeRemoved에 저장합니다.
 
@@ -98,4 +98,3 @@ Lane의 Tick함수에서 FinishRemovingLane/ FinishClearing 함수를 불러 열
 
 ### 함수
 * LaneManager
-   * void AddSelectedStations(class AStation* Station);
