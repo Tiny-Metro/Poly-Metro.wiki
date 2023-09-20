@@ -73,6 +73,7 @@
   * 노선에 열차를 놓을 때 열차는 가장 가까운 역 방향으로 진행한다
   ![image](https://user-images.githubusercontent.com/50050003/209504306-5153f7cb-41fa-40db-a456-e83b21d74d45.png)
   * 열차가 지나가는 노선을 삭제하면 열차가 다음 역에 도착한 후 삭제된다.
+
   * 아래와 같은 상항은 주황색 노선이 세모역을 통과하는 것으로 세모역을 들리지 않는다.
   ![image](https://user-images.githubusercontent.com/50050003/211809611-7f0e874d-c9eb-4acc-81b1-6837d6b18883.png)
  
