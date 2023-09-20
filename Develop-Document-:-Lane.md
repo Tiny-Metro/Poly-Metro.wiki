@@ -12,6 +12,7 @@
 LaneManager 생성은 TinyMetroGameModeBase 에서 담당합니다.
 
 ### 생성
+
 역을 하나 클릭/터치할 때마다 AddSelectedStations로 SelectedStations 배열에 역을 추가합니다.
 
 IsPlacementValid 변수로 노선 연장/축소 와 생성을 구분합니다.
@@ -21,6 +22,7 @@ IsPlacementValid 이 false면 노선 생성으로 SelectedStations에 역이 2�
 새로 생긴 노선에는 열차 아이템이 있으면 Lane의 SpawnTrain함수로 열차를 하나 스폰합니다.
 
 ### 연장 / 축소
+
 노선의 양쪽 핸들을 클릭/터치하면 이벤트로 LaneManager의 IsPlacementValid 변수를 true로 만듭니다.
 
 그리고 Is Start/End Handle Editing 변수를 true로 만듭니다.
