@@ -5,7 +5,7 @@
 ## 기능
 노선은 터치, 클릭으로 생성, 연장, 취소할 수 있습니다.
 
-자세한 작동은 [Document : 인게임](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B8%EA%B2%8C%EC%9E%84) 에서 확인할 수 있습니다.
+자세한 내용은 [Document : 인게임](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%9D%B8%EA%B2%8C%EC%9E%84) 에서 확인할 수 있습니다.
 
 ## 개발
 노선은 LaneManager와 Lane 클래스에 구현되어 있습니다.
