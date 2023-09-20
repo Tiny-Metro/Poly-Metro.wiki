@@ -8,7 +8,7 @@
 - 한윤재: 모바일에서 레인 생성을 위해 리펙토링 후 풀리퀘 및 문서화
 - 김경준: Readme.md 파일 형식 수정
 
-# 논의
+## 논의
 - 모바일 설정 23.9.15 예정
   1. Android debug bridge (ADB) 1.0.41
   2. Android studio 4.0
