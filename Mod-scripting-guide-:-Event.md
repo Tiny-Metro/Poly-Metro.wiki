@@ -1,6 +1,16 @@
 # 개요
 본 문서는 이벤트의 모딩에 사용되는 스크립트 파일의 구조를 설명합니다.
 
+# 주의 사항
+**해당 항목은 [Mod scripting guide : Investment](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Mod-scripting-guide-:-Investment)와 중복되는 내용을 담고 있습니다.**<br>
+스크립트 작성 시 주의해야 할 사항은 다음과 같습니다.
+- 0000번 스크립트를 통해 확인 가능한 템플릿이 지켜져야 합니다.
+- Lua에서 기본적으로 사용 가능한 라이브러리(math, string 등)를 사용할 수 있습니다.
+- API는 적절한 용도에 맞게 사용되어야 합니다. (ex. Event에서 Investment의 API를 사용할 수 없습니다.)
+- **같은 카테고리 내 스크립트 파일의 전역변수는 모두 공유됩니다.** 따라서, 변수 선언에 다음과 같은 Convention을 권장합니다.
+  - {VariableName}_{ScriptId}
+  - ex. Event.1234.lua파일의 n이라는 변수를 사용할 경우, n_1234라는 이름을 권장합니다.
+
 # 코드 본문 (Event.0000.lua)
 ```
 -- Event data
