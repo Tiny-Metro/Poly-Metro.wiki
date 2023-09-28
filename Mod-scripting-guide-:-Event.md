@@ -22,6 +22,13 @@ end
 -- Event start (event effect)
 function Start()
 end
+
+EventDataStruct = {}
+EventDataStruct.EventData = EventData
+EventDataStruct.Weight = Weight
+EventDataStruct.Start = Start
+
+return EventDataStruct
 ```
 위 스크립트는 Event.0000.lua파일의 코드입니다.<br>
 이후 참조에 용이하도록, 샘플의 목적으로 배치했습니다.<br>
@@ -73,6 +80,20 @@ end
 ```
 Event가 발생했을 시 미치는 영향을 지정하는 함수입니다.<br>
 확률 조정과 같은 효과의 경우, 이벤트가 종료될 시 자동으로 기존 상태로 돌아갑니다.
+
+## EventDataStruct
+```
+EventDataStruct = {}
+EventDataStruct.EventData = EventData
+EventDataStruct.Weight = Weight
+EventDataStruct.Start = Start
+
+return EventDataStruct
+```
+코드의 마지막에 있는 EventDataStruct및 return구문입니다.<br>
+엔진에서 스크립트를 읽어들이기 위해 반드시 필요한 구문으로, 추가적인 편집은 불필요합니다.<br>
+
+***
 
 # 샘플 코드
 다음 문서는 Lua스크립팅에 관련된 샘플 코드를 첨부하고 있습니다.<br>
