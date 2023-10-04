@@ -248,7 +248,7 @@ Foo.TotalPlacementCount
 ```
 Foo = GetBankStatistics()
 Foo.TotalUsingLoanCount
-Foo.TotalRepayCount
+Foo.TotalRepayMoney
 Foo.TotalLoanMoeny
 Foo.TotalRepayInterestMoney
 ```
