@@ -355,6 +355,32 @@ AddMoney(100)
 - 수익에 반영되지 않습니다.
 - 정수 값만 허용됩니다.
 
+### Get...AtStart(InvetmentId)
+- 게임의 수치에 대하여 투자 미션 시작 시점의 값을 가져오는 함수입니다.
+- Get...AtStart의 형식을 지니고 있으며, 투자 미션의 Id값을 요구합니다.
+- 해당되는 함수는 다음과 같습니다.
+```
+GetTimestampAtStart(InvetmentId)
+GetDefaultStatisticsAtStart(InvetmentId)
+GetLaneStatisticsAtStart(InvetmentId)
+GetLaneDetailStatisticsAtStart(InvetmentId)
+GetShopStatisticsAtStart(InvetmentId)
+GetTrainStatisticsAtStart(InvetmentId)
+GetSubtrainStatisticsAtStart(InvetmentId)
+GetBridgeStatisticsAtStart(InvetmentId)
+GetTunnelStatisticsAtStart(InvetmentId)
+GetBankStatisticsAtStart(InvetmentId)
+GetStationInfosAtStart(InvetmentId)
+GetTrainInfosAtStart(InvetmentId)
+```
+- 다음은 투자 미션 Id 9999의 시작 시점의 날짜를 받아오는 코드입니다.
+```
+startDate = GetTimestampAtStart(9999)
+startDate.Date
+```
+- 투자 미션의 Id는 투자 미션의 파일명의 Id와 동일해야 합니다.
+- 다른 값이 입력될 경우, 정상적으로 작동하지 않을 수 있습니다.
+
 ***
 
 ### AddItem(Item, Amount)
