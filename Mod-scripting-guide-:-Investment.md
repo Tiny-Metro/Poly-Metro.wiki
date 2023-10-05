@@ -40,6 +40,15 @@ end
 
 -- Investment award
 function Award()
+
+InvestmentDataStruct = {}
+InvestmentDataStruct.InvestmentData = InvestmentData
+InvestmentDataStruct.Start = Start
+InvestmentDataStruct.Appearance = Appearance
+InvestmentDataStruct.Process = Process
+InvestmentDataStruct.Award = Award
+
+return InvestmentDataStruct
 end
 ```
 위 스크립트는 **Investment.0000.lua**파일의 코드입니다.<br>
@@ -75,12 +84,11 @@ Data의 각 속성은 다음과 같은 역할을 수행합니다.<br>
 스크립트 중 Start 항목입니다.<br>
 ```
 -- Call when investment start
--- Used save info when start
 function Start()
 end
 ```
 투자 미션의 시작 시 호출되는 함수입니다.<br>
-미션 시작 시점에 저장되어야 하는 정보가 있을 경우, 이 함수에서 수행이 가능합니다.
+시작과 함께 실행되어야 하는 함수, 호출되어야 하는 API가 있을 경우 추가할 수 있습니다.
 
 ## Appearance
 스크립트 중 Appearance 항목입니다.<br>
@@ -124,6 +132,23 @@ end
 ```
 투자 미션 성공 시 호출되는 함수입니다.<br>
 투자 미션의 보상을 지급하는 기능을 구현할 수 있습니다.
+
+
+## InvestmentDataStruct
+```
+InvestmentDataStruct= {}
+InvestmentDataStruct.InvestmentData = InvestmentData
+InvestmentDataStruct.Start = Start
+InvestmentDataStruct.Appearance = Appearance
+InvestmentDataStruct.Process = Process
+InvestmentDataStruct.Award = Award
+
+return InvestmentDataStruct
+```
+코드의 마지막에 있는 InvestmentDataStruct및 return구문입니다.<br>
+엔진에서 스크립트를 읽어들이기 위해 반드시 필요한 구문으로, 추가적인 편집은 불필요합니다.<br>
+
+***
 
 # 샘플 코드
 다음 문서는 Lua스크립팅에 관련된 샘플 코드를 첨부하고 있습니다.<br>
