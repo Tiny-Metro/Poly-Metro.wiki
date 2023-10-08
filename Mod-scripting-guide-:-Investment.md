@@ -40,6 +40,7 @@ end
 
 -- Investment award
 function Award()
+end
 
 InvestmentDataStruct = {}
 InvestmentDataStruct.InvestmentData = InvestmentData
@@ -49,7 +50,6 @@ InvestmentDataStruct.Process = Process
 InvestmentDataStruct.Award = Award
 
 return InvestmentDataStruct
-end
 ```
 위 스크립트는 **Investment.0000.lua**파일의 코드입니다.<br>
 이후 참조에 용이하도록, 샘플의 목적으로 배치했습니다.<br>
