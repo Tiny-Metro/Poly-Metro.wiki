@@ -29,7 +29,7 @@
 - 한윤재: 노선 버그 수정
 - 김경준: 테스트
 
-다음 회의는 투표를 통해 결정
+멤버가 빠지더라도 회의는 텀을 짧게해서 진행
 # Participants
 * [cstrnull00](https://github.com/cstrnull00)
 * [seong0929](https://github.com/seong0929)
