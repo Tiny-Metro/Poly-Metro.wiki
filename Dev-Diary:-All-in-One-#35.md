@@ -30,7 +30,6 @@
 - 김다은: hub 적용을 위한 hub 구조 조정, 아이콘, 인트로 화면(로딩)
 - 한윤재: 노선 버그 수정
 
-
 다음 회의 10.10(화) 디스코드 오후 8시
 # Participants
 * [cstrnull00](https://github.com/cstrnull00)
