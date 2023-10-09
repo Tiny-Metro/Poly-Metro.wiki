@@ -1,6 +1,5 @@
 # 개요
-[Poly-Metro 효과음 정리.docx](https://github.com/Tiny-Metro/Tiny-Metro/files/12843658/Poly-Metro.docx)<br>
-위 문서에 기반한, 프로젝트에서 사용 할 효과음의 용어에 대한 정리입니다.
+프로젝트에서 사용 할 효과음의 용어에 대한 정리입니다.
 
 # 용어 정리
 |문서 및 한글 용어|->|프로젝트 변수명|
