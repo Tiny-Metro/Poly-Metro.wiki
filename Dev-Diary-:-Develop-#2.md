@@ -23,7 +23,7 @@
 - project-TargetHardware을 안드로이드로 설정 후 restart
    - 오류 시 "adb start-server"
 - binaries, deriveddatacache, intermediate, tinymetro.sln 파일 삭제 후, 프로젝트 우클릭 "Generate visual studio project files" 클릭
-  - 오류 시 pluhins의 LuaMachine을 삭제 후, [LuaMachine](https://github.com/rdeioris/LuaMachine/releases)을 설치 후 대체
+  - 오류 시 plugins의 LuaMachine을 삭제 후, [LuaMachine](https://github.com/rdeioris/LuaMachine/releases)을 설치 후 대체
 - 언리얼 엔진 서울 맵에서 play 옆 옵션에서 "Quick Launch"에 안드로이드 버튼 클릭
 - 대략 5분 소요 후 앱이 생성된 후 실행 가능
 
