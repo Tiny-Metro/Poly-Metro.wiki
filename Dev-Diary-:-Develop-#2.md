@@ -18,7 +18,7 @@
   - 완료 후 cmd창을 꺼도 무관
 - 탐색기에서 "%NDKROOT%"를 검색
 - 안드로이드 스튜디오의 설정에서 sdk tool탭에서 sdk 30.0.3, 29.0.2, 28.0.3, 24.0.0, ndk는 25.2.9, 24.0.8, 21.4.7, 21.1.6, android sdk command-line은 9.0미만 전부, command line tools는 Cmake 3.10.2 을 설치
-- 내 컴퓨터 우클릭 설정 > 고급 시스템 설정 > 고급 > 환경 변수에서 사용자 변수에 변수 이름을 ANDROID_HOME 값을 "(전략)\Local\Android\Sdk" 추가, 변수 이름을 NDKROOT 값을 "(전략)\Local\Android\\NDK" 추가
+- 내 컴퓨터 우클릭 설정 > 고급 시스템 설정 > 고급 > 환경 변수에서 사용자 변수에 변수 이름으로 ANDROID_HOME, 경로를 "(전략)\Local\Android\Sdk"로 추가, 변수 이름을 NDKROOT로, 경로를 "(전략)\Local\Android\Sdk\ndk" 추가
 - 언리얼 엔진 현 프로젝트에서 프로젝트 세팅 > 플렛폼 > 안드로이드에서 minimum sdk level을 24로 변경 , Bulid의 support bool 칸 , 안드로이드 sdk에서 "location Android SDK"와 "location Android NDK"에 각각 부여
 - project-TargetHardware을 안드로이드로 설정 후 restart
    - 오류 시 "adb start-server"
