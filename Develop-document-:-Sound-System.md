@@ -28,6 +28,14 @@ SoundManager를 사용하기 위해 레벨에 배치할 시, 다음 사항이 �
 Game Level일 경우, GameMode에서 SoundManager를 자동으로 스폰합니다.<br>
 이 경우, 레벨에 SoundManager를 배치할 필요가 없습니다.
 
+# SoundManager 가져오기
+SoundManager는 다음과 같은 두 가지 방법으로 가져올 수 있습니다.
+## Game Level이 아닐 경우
+타이틀 등의 Game Level이 아닐 경우, UGameplayStatics::GetActorOfClass함수를 이용합니다.
+## Game Level일 경우
+Game Level일 경우, SoundManager는 GameMode에 의해 스폰됩니다.<br>
+따라서, GameMode의 GetSoundManager함수를 이용합니다.
+
 # 기능 및 사용
 SoundManager는 다음과 같은 기능을 수행합니다.
 ## 타이틀 BGM 재생
