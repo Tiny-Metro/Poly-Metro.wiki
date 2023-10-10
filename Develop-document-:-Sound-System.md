@@ -67,12 +67,15 @@ void SoundManager::PlaySound(TinyMetroEffectSound)
 ## 배경음 및 효과음 크기 조절
 배경음 및 효과음의 크기는 다음과 같이 조절할 수 있습니다.
 ```
+void SoundManager::SetMasterVolume(float)
 void SoundManager::SetBackgroundVolume(float)
 void SoundManager::SetEffectVolume(float)
 ```
 또한, 다음 함수를 통해 현재 배경음 및 효과음의 값을 받아올 수 있습니다.
 ```
+float SoundManager::GetMasterVolume()
 float SoundManager::GetBackgroundVolume()
 float SoundManager::GetEffectVolume()
 ```
-배경음 및 효과음 크기에 해당하는 값은 0.0 ~ 1.0사이의 값이 권장됩니다.
+Master volume의 경우, Background 및 Effect모두에 영향을 미치는 값입니다.<br>
+최종적인 Background 및 Effect값은 각각의 값에 Master volume의 값이 곱해져서 적용됩니다.
