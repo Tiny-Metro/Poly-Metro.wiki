@@ -20,6 +20,21 @@ TinyMetro 프로젝트의 소리 (배경, 효과음)은 SoundManager 클래스�
 
 해당 변수명은 TinyMetroEffectSound enum class에 정의되어 있습니다.
 
+# 효과음 호출 위치
+각각의 효과음은 다음 위치에 정의되어 있습니다.
+|효과음 종류| -> |호출 위치|
+|------|---|---|
+|역 생성 알림||StationManager::SpawnStation|
+|기차 배치||Train::ServiceStart|
+|객차 배치||Subtrain::ServiceStart|
+|기차 업그레이드||TrainTemplate::Upgrade|
+|역 업그레이드||Station::Upgrade|
+|이벤트 발생||TinyMetroEventManager::OccurEvent|
+|메뉴 버튼 / 상점 등 버튼 클릭||[]|
+|상점 <-> 은행 <-> 정책 등 탭간 이동 ||[]|
+|정지||[]|
+|재생||[]|
+
 # 배치
 SoundManager를 사용하기 위해 레벨에 배치할 시, 다음 사항이 고려되어야 합니다.
 ## Game Level이 아닐 경우
