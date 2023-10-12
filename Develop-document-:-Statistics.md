@@ -92,6 +92,6 @@ BankStatistics
 |변수 이름|타입|설명|값 접근 위치|
 |-|-|-|-|
 |TotalUsingLoanCount|int32|대출 이용 횟수|Loan::ActivateLoan|
-|TotalRepayMoney|int32|반환금 총액|Loan::Repay|
+|TotalRepayMoney|int32|반환금 총액|Loan::Repay<br>Loan::RepayAll|
 |TotalLoanMoney|int32|대출금 총액|Loan::ActivateLoan|
-|TotalRepayInterestMoney|int32|반환 이자 총액|[]|
+|TotalRepayInterestMoney|float|반환 이자 총액|Loan::Repay<br>Loan::RepayAll|
