@@ -16,15 +16,15 @@ BankStatistics
 이하 항목으로 구성되어 있습니다.
 |변수 이름|타입|설명|값 접근 위치|
 |-|-|-|-|
-|TotalArrivePassegner|int32|누적 승객 수|[]<br>asdf|
-|WeeklyArrivePassenger|int32|주간 승객 수|[]|
-|TotalIncome|int32|누적 수입|[]|
-|WeeklyIncome|int32|주간 수입|[]|
-|TotalSpending|int32|누적 지출|[]|
-|WeeklySpending|int32|주간 지출|[]|
-|AverageComplain|float|불만도 평균|[]|
-|ServiceStationCount|int32|운영중인 역의 수|[]|
-|UpgradeStationCount|int32|업그레이드 된 역의 수|[]|
+|TotalArrivePassegner|int32|누적 승객 수|ATrainTemplate::AddPassenger|
+|WeeklyArrivePassenger|int32|주간 승객 수|ATrainTemplate::AddPassenger|
+|TotalIncome|int32|누적 수입|ATinyMetroPlayerState::AddIncome|
+|WeeklyIncome|int32|주간 수입|ATinyMetroPlayerState::AddIncome|
+|TotalSpending|int32|누적 지출|ATinyMetroPlayerState::AddIncome|
+|WeeklySpending|int32|주간 지출|ATinyMetroPlayerState::AddIncome|
+|AverageComplain|float|불만도 평균|StationManager::Tick|
+|ServiceStationCount|int32|운영중인 역의 수|StationManager::Tick|
+|UpgradeStationCount|int32|업그레이드 된 역의 수|StationManager::Tick|
 
 # LaneStatistics
 노선의 정보를 담고 있는 통계 클래스입니다.<br>
