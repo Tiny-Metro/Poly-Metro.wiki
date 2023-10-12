@@ -72,10 +72,10 @@ BankStatistics
 |변수 이름|타입|설명|값 접근 위치|
 |-|-|-|-|
 |TotalPurchaseCount|int32|구매 횟수|Shop::PurchaseTrain<br>Shop::PurchaseSubtrain|
-|TotalPlacementCount|int32|배치 횟수|[]|
-|TotalShiftCount|int32|이동 횟수|[]|
-|TotalRetrievalCount|int32|회수 횟수|[]|
-|TotalUpgradeCount|int32|업그레이드 횟수|[]|
+|TotalPlacementCount|int32|배치 횟수|TrainTemplate::ServiceStart|
+|TotalShiftCount|int32|이동 횟수|TrainTemplate::ServiceStart|
+|TotalRetrievalCount|int32|회수 횟수|Train::DespawnTrain<br>Subtrain::DespawnTrain|
+|TotalUpgradeCount|int32|업그레이드 횟수|Train::Upgrade<br>Subtrain::Upgrade|
 
 # BridgeStatistics, TunnelStatistics
 다리와 터널의 정보를 담고 있는 통계 클래스입니다.<br>
