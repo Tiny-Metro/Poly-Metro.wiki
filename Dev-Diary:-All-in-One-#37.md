@@ -4,20 +4,15 @@
 
 # In Progress
 
-
 ## 논의
 
-
 # TODO
-
-
 
 # Participants
 * [seong0929](https://github.com/seong0929)
 * [ruru14](https://github.com/ruru14)
 * [KimDa99](https://github.com/KimDa99)
 * [yoon-H](https://github.com/yoon-H)
-* [AzureSoda](https://github.com/AzureSoda)
 
 # Date
 2023.10.12
