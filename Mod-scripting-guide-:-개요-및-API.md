@@ -255,7 +255,7 @@ Foo.TotalRepayInterestMoney
 - TotalUsingLoanCount : 이용중인 대출 상품의 갯수를 나타냅니다. 0 이상의 정수 값을 가집니다.
 - TotalRepayMoney : 지금까지 상환한 대출금을 나타냅니다. 0 이상의 정수 값을 가집니다.
 - TotalLoanMoney : 지금까지 대출한 금액의 총량을 나타냅니다. 0 이상의 정수 값을 가집니다.
-- TotalRepayInterestMoney : 지금까지 납부한 총 이자를 나타냅니다. 0 이상의 정수 값을 가집니다.
+- TotalRepayInterestMoney : 지금까지 납부한 총 이자를 나타냅니다. 0 이상의 실수 값을 가집니다.
 
 ***
 
