@@ -19,7 +19,7 @@
 # TODO
 - 김다은: 해상도에 맞춰 UI 조정
 
-다음 회의 10월 14일(일) 디스코드 오후 8시
+다음 회의 10월 15일(일) 디스코드 오후 8시
 # Participants
 * [seong0929](https://github.com/seong0929)
 * [ruru14](https://github.com/ruru14)
