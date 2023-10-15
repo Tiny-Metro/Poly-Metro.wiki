@@ -79,3 +79,4 @@
 - [Document: 튜토리얼](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC)
 - [Document: 상점과 은행과 투자](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%EC%83%81%EC%A0%90%EA%B3%BC-%EC%9D%80%ED%96%89,-%ED%88%AC%EC%9E%90)
 - [Document: 통계](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-%ED%86%B5%EA%B3%84)
+- [Document: Icons & images](https://github.com/Tiny-Metro/Tiny-Metro/wiki/Document:-Icons-&-images)
