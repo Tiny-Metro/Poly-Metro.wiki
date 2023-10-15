@@ -10,3 +10,5 @@
 |![Launch_Landscape](https://github.com/Tiny-Metro/Tiny-Metro/assets/46642837/ad2f9d11-9275-4658-a608-d414ea60abb5)|
 |:-:|
 |Launch Landscape/Download Background Horizontal Image|
+|![Launch_Portrait_1 (1)](https://github.com/Tiny-Metro/Tiny-Metro/assets/46642837/7543029e-c1d9-4b99-8484-32b6a412ee25)|
+|Launch Portrait/Download Background Vertical Image|
