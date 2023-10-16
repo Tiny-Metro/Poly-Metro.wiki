@@ -9,6 +9,23 @@
 # Images
 |![Launch_Landscape](https://github.com/Tiny-Metro/Tiny-Metro/assets/46642837/ad2f9d11-9275-4658-a608-d414ea60abb5)|
 |:-:|
-|Launch Landscape/Download Background Horizontal Image|
+|Launch Landscape|
+|![Download Background Vertical Image](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/de4ff3e8-acac-4261-b83c-1d479eb8197e)|
+|Download Background Horizontal Image|
 |![Launch_Portrait_1 (1)](https://github.com/Tiny-Metro/Tiny-Metro/assets/46642837/7543029e-c1d9-4b99-8484-32b6a412ee25)|
-|Launch Portrait/Download Background Vertical Image|
+|Launch Portrait|
+|![Download Background Horizontal Image](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/c988359a-19ac-46dc-a08f-a77892ab3c10)|
+|Download Background Vertical Image|
+
+# Gameplay Image
+|||
+|:-:|:-:|
+|맵 원경|역 클로즈업|
+|||
+|레인 하나에 다니는 기차|기차와 동차 에셋|
+|||
+|상점 UI 화면|은행 UI 화면|
+|||
+|정책 UI 화면|이벤트 UI 화면|
+|||
+|통계 UI 화면|적당히 역과 기차가 다니는 게임 플레이 화면|
