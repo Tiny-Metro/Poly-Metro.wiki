@@ -120,5 +120,70 @@ ChangeLaneAppearance는 새로운 경로를 LaneArray에 덮어쓰고, Spline을
 
 그리고 필요한 BridgeTunnel Item을 ConnectBT로 추가합니다.
 
-### 함수
-* LaneManager
+### LaneManager
+* Property
+   * TMap<int32, ALane*> Lanes;
+      * Lane 포인터를 저장한 배열입니다.
+   * bool IsPlacementValid;
+      * True면 노선의 핸들을 선택한 상태입니다.
+   * FLaneSelectDelegate LaneSelectDelegate;
+      * Lane을 선택했을 때 실행됩니다.
+   * FLaneCancelDelegate LaneCancelDelegate;
+      * Lane 선택을 취소했을 때 실행됩니다. 
+   * UClass* LaneClass = nullptr;
+   * bool CanAssignBridge;
+   * bool CanAssignTunnel;
+   * TArray<int32> NextLaneNums = {1,2,3,4,5,6,7,8};
+      * 새로 생성될 Lane의 Id 리스트입니다.
+   * TArray<UMaterial*> LaneMaterial;
+   * TArray<FSoftObjectPath> LaneMaterialPath;
+   * int32 SelectedLaneNum;
+      * 현재 선택된 Lane의 Id입니다.
+   * int32 UILaneNum;
+      * UI에 표시될 Lane의 Id입니다.
+   * TArray<class AStation*> SelectedStations;
+      * 현재 선택된 역의 포인터를 담은 배열입니다.
+* Function
+   * int32 GetLaneCount() const;
+      * Lane 개수를 받습니다.
+   * int32 GetRandomLaneId() const;
+   * void SetCanAssginBridge(bool AssginBridge);
+   * void SetCanAssginTunnel(bool AssginTunnel);
+   * void AddNextLaneNums(int32 LaneNum);
+      * NextLaneNums에 LaneNum을 추가하고 정렬합니다.
+   * void RemoveNextLaneNums();
+      * NextLaneNums의 첫 요소를 지웁니다.
+   * void RemoveDestroyedLane(int LaneNum);
+   * void SetUILaneNum(int32 Num);
+      * UILaneNum을 설정합니다.
+   * int32 GetUILaneNum();
+      * UILaneNum을 받습니다.
+   * void SetSelectedLaneNum(int32 Num);
+      * SelectedLaneNum을 받고 UILaneNum을 설정합니다.
+   * void AddSelectedStations(class AStation* Station);
+      * SelectedStations에 Station을 추가하고 조건에 따라 노선 생성, 연장, 축소 등을 결정합니다.
+   * void CancelSelectedStations();
+      * SelectedStations를 비웁니다.
+   * class ALane* SpawnLane();
+      * Lane 스폰함수입니다.
+   * void CreatingNewLane();
+      * 새로운 노선을 만드는 함수입니다.
+   * ALane* GetLaneById(int32 LaneId);
+      * LaneId로 Lane 포인터를 반환합니다.
+   * void InitLaneMaterial();
+   * void LaneMaterialDeferred();
+   * TArray<UMaterial*> GetLaneMaterial() const;
+   * int32 GetPosition(FIntPoint Start, FIntPoint End);
+   * void Save();
+      * LaneManager와 Lane의 정보를 저장합니다.
+   * bool Load();
+      * LaneManagerSaveGame으로부터 저장된 정보를 받아 정보를 넣습니다.
+   * class ALane* LoadLane(int32 LaneId);
+      * 각 Lane의 Load 함수를 호출합니다.
+   * void CheckTransferStation();
+      * 환승역을 집계해 Statistics에 저장합니다.
+
+### Lane 함수
+* Property
+
+* Function
