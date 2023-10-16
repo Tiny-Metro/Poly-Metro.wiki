@@ -78,6 +78,8 @@ ExtendLane에서는 IsPlacementValid와 Is Handle Editing 변수로 AddStationSt
 
 ### 경로 계산(TODO)
 
+### 노선 스플라인 구현(TODO)
+
 ### 다리/터널 아이템 개수 확인(TODO)
 
 ### 지연 삭제
@@ -94,9 +96,29 @@ ExtendLane에서는 IsPlacementValid와 Is Handle Editing 변수로 AddStationSt
 
 Lane의 Tick함수에서 FinishRemovingLane/ FinishClearing 함수를 불러 열차를 확인한 후, 없다면 축소/삭제를 진행합니다.
 
+### 노선 모양 변경
 
+노선을 더블 클릭하면 해당 구간은 반대로 노선 모양이 변경됩니다.
 
-### 노선 스플라인 구현(TODO)
+LaneArray에 있는 SplineMeshComponent에 각각 AddDynamic으로 터치, 클릭 이벤트를 추가합니다.
+
+CheckDoubleTap, CheckDoubleClick으로 더블 클릭을 판별하고 맞다면 DoubleTapEvent 함수로 넘어가 이벤트가 일어난 메시가 있는 구간을 받습니다.
+
+구간 양 끝에 해당하는 Station을 GetConnectedStations 함수로 찾고, 이를 CheckIsChangableLaneAppearance 함수로 넘깁니다.
+
+이 함수에서는 모양 변경이 가능한지 파악하기 위해 BridgeTunnel 아이템의 개수, 양 끝 역을 목적지로 갖는 열차의 개수를 확인합니다.
+
+먼저 현재 경로로의 FLanePoint들을 찾아 배치된 BridgeTunnel 아이템의 개수와 보유하고 있는 아이템 개수를 더한 값과,
+
+새로 만들어질 경로의 FLanePoint들에 배치될 BridgeTunnel 아이템의 개수를 비교합니다.
+
+여기서 가능하다면 열차의 개수를 확인하고 열차가 없다면 DisConnectBT를 한 뒤, ChangeLaneAppearance 함수로, 있으면 지연 변경을 진행합니다.
+
+지연 변경은 앞서 설명한 지연 삭제와 작동 방식이 같습니다.
+
+ChangeLaneAppearance는 새로운 경로를 LaneArray에 덮어쓰고, Spline을 만들어 새로운 메시를 연결합니다.
+
+그리고 필요한 BridgeTunnel Item을 ConnectBT로 추가합니다.
 
 ### 함수
 * LaneManager
