@@ -17,6 +17,9 @@
   - project setting > Input 으로 카메라 조작 모드, mouse properties
 
 # TODO
+- 오성혁: 열차 속도 조정
+- 김도현: 카메라 속도 조정
+
 - 다음 회의 10/17(화) 디스코드 오후 8시
 
 # Participants
