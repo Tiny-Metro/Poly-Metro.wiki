@@ -195,91 +195,151 @@ ChangeLaneAppearance는 새로운 경로를 LaneArray에 덮어쓰고, Spline을
 * Lane Information
    * Property
       * int32 LaneId;
-      * bool IsCircularLine = false;
+         * 노선의 번호입니다.
+      * bool IsCircularLine;
+         * 순환선 여부를 저장합니다.
       * TArray<class AStation*> StationPoint;
+         * 노선이 가진 역의 배열입니다.
       * TArray<FLanePoint> LaneArray;
+         * 노선이 가진 그리드 상의 지점입니다.
    * Function
-      * int32 GetLaneId() const;
+      * int32 GetLaneId();
+         * 노선 번호를 반환합니다.
       * void SetLaneId(int _LaneId);
-      * bool GetIsCircularLine() const;
+         * 노선 번호를 설정합니다.
+      * bool GetIsCircularLine();
+         * 순환선 여부를 반환합니다.
       * void SetIsCircularLine(bool _Circular);
+         * 순환선 여부를 설정합니다.
 
 * Delay Removing
    * Property
       * TArray <AStation*> StationsToBeRemovedAtEnd;
+         * 노선의 끝 부분에서 삭제될 역입니다.
       * TArray <AStation*> StationsToBeRemovedAtStart;
+         * 노선의 시작 부분에서 삭제될 역입니다.
       * TArray <AStation*> StationPointBeforeRemovedEnd;
+         * 노선 끝 부분에서 삭제되기 전 StationPoint입니다.
       * TArray <AStation*> StationPointBeforeRemovedStart;
-      * bool DoesStationsToBeRemovedAtStart= false;
-      * bool DoesStationsToBeRemovedAtEnd = false;
-      * bool DoesLaneToBeRemoved = false;
+         * 노선 시작 부분에서 삭제되기 전 StationPoint입니다.
+      * bool DoesStationsToBeRemovedAtStart;
+         * 노선 시작 부분에서 삭제가 예약되었는지 확인합니다.
+      * bool DoesStationsToBeRemovedAtEnd;
+         * 노선 끝 부분에서 삭제가 예약되었는지 확인합니다.
+      * bool DoesLaneToBeRemoved;
+         * 노선 전체 삭제가 예약되었는지 확인합니다.
    * Function
       * void FinishRemovingLaneAtStart();
 	 * virtual void FinishRemovingLaneAtStart_Implementation();
+         * 삭제될 역을 향하는 열차의 개수를 검사해 시작 부분의 삭제를 진행합니다.
       * void FinishRemovingLaneAtEnd();
 	 * virtual void FinishRemovingLaneAtEnd_Implementation();
+         * 삭제될 역을 향하는 열차의 개수를 검사해 시작 부분의 삭제를 진행합니다.
       * void FinishClearingLane();
 	 * virtual void FinishClearingLane_Implementation();
+         * 노선의 열차를 검사해 노선 전체 삭제를 진행합니다.
       * bool CheckTrainsByDestination(const TArray <class AStation*>& Stations);
+         * 목적지와 출발지로 해당 역을 받는 열차가 있는지 확인합니다.
       * void NotifyTrainsOfRemoving(const TArray <class AStation*>& Stations);
+         * 사라질 구간의 열차에 삭제 알림을 보냅니다.
       * void ModifyStationInfoWhenRemoving(const TArray <class AStation*>& Stations);
+         * 삭제되는 구간의 역을 비활성화하고 역에 저장된 노선을 삭제합니다.
       * TArray<class AStation*> CollectEveryStations();
+         * 삭제될 역을 모두 모읍니다.
       * void MarkLaneToRemoveFromStart(int32 Index);
+         * 삭제될 노선의 시작 부분을 표시합니다.
       * void MarkLaneToRemoveFromEnd(int32 Index,int32 ExStationNum);
+         * 삭제될 노선의 끝 부분을 표시합니다.
       * void MarkLaneToClear();
+         * 전체 노선의 삭제를 표시합니다.
 	
 * Train Related
    * Function
       * FIntPoint GetNextLocation(class ATrainTemplate* Train, FIntPoint CurLocation, TrainDirection Direction);
+         * 해당 열차의 다음 목적지를 반환합니다.
       * TrainDirection SetDirectionInit(class AStation* Station, FIntPoint CurLocation) const;
+         * 목표역과 현재 위치로 열차의 상행, 하행을 결정합니다.
       * void SpawnTrain();
+         * 새로 생성된 노선 위에 열차를 생성합니다.
       * AStation* GetNextStation(AStation* CurrStation, TrainDirection Direction);
+         * 열차의 진행 방향을 이용해 다음 역을 반환합니다.
 
 * Change Appearance
    * Property
-      * int32 PressedCount =0;
+      * int32 PressedCount;
+         * 더블 클릭을 판단하는 클릭 횟수입니다.
    * Function
       * void ChangeLaneAppearance(TArray<FLanePoint> AddLaneArray, int32 StartIndex, int32 EndIndex);
+         * 일정 구간의 노선 모양을 바꿉니다.
       * void DoubleTapEvent(USplineMeshComponent* ClickedMesh);
+         * 더블 클릭 / 터치 이벤트가 일어나면 실행되는 함수입니다.
       * void CheckIsChangableLaneAppearance(TArray<AStation*> TargetStations);
+         * 노선 모양을 변경할 수 있을지 확인합니다.
       * void CheckDoubleTap(ETouchIndex::Type FingerIndex, UPrimitiveComponent* TouchedComponent);
+         * 더블 터치인지 확인합니다.
       * void CheckDoubleClick(UPrimitiveComponent* TouchedComponent, FKey ButtonPressed);
+         * 더블 클릭인지 확인합니다.
       * void InitPressedCountDelay(ETouchIndex::Type FingerIndex, UPrimitiveComponent* TouchedComponent);
+         * 더블 터치 판단에 사용되는 이벤트입니다.
       * void InitPressedCountDelayWithClick(UPrimitiveComponent* TouchedComponent, FKey ButtonReleased);
+         * 더블 클릭 판단에 사용되는 이벤트입니다.
       * TArray<AStation*> GetConnectedStations(USplineMeshComponent* ClickedMesh);
+         * 인식된 SplineMeshcomponent로 해당 구간을 반환받습니다.
 
 * Delay Changing Appearance
    * Property
       * TArray<AStation*> ChangeAppearanceStations;
+         * 노선 변경 구간의 양 끝 역입니다.
       * TArray<TArray<FIntPoint>> CurTunnelArea;
+         * 현재 터널이 배치된 위치를 나타냅니다.
       * TArray<TArray<FIntPoint>> CurBridgeArea;
+         * 현재 다리가 배치된 위치를 나타냅니다.
       * TArray<FLanePoint> NewLaneArray;
+         * 새로 변경할 노선 경로를 나타냅니다.
       * int32 StartLaneArrayIndex;
+         * 모양이 바뀔 구간의 시작 인덱스입니다.
       * int32 EndLaneArrayIndex;
-      * bool AppearanceWillBeChanged = false;
+         * 모양이 바뀔 구간의 끝 인덱스입니다.
+      * bool AppearanceWillBeChanged;
+         * 지연 모양 변경을 진행할지 나타냅니다.
    * Function
       * void InitDelayChangeAppearanceValues();
+         * 지연 모양 변경에 필요한 변수를 모두 저장하는 함수입니다.
       * bool CheckTrainsByDestinationForChangeAppearance(const TArray <class AStation*>& Stations);
+         * 해당 역을 목표역으로 설정한 열차가 있는지 확인합니다.
 
 * Save & Load
    * Property
-      * bool HasSaveFile = false;
+      * bool HasSaveFile;
+         * 세이브 파일이 있는지 나타냅니다.
    * Function
       * void Save();
+         * 게임 진행 중 저장해야 할 노선의 정보를 LaneSaveGame으로 저장합니다.
       * bool Load();
+         * LaneSaveGame으로 저장된 파일을 불러와 Level에 불러옵니다.
       * void SpawnLaneMesh();
+         * LaneMesh를 생성합니다.
       * void SetHasSaveFile(bool hasSave);
+         * 세이브 파일 존재 여부를 설정합니다.
 
 * Statistics
    * Function
       * void SubTotalLaneCount();
+         * 총 노선의 수를 감소합니다.
       * void AddTotalModifyAndDeleteCount();
+         * 노선의 수정, 삭제 횟수를 추가합니다.
       * void AddModifyAndReduceCountInEachLane();
+         * 노선의 수정, 축소 횟수를 추가합니다.
       * void AddServiceStationCount(int32 Num);
+         * 운행 중인 역의 개수를 추가합니다. 
       * void SubServiceStationCount(int32 Num);
+         * 운행 중인 역의 개수를 감소합니다.
       * float GetStationComplainAverage();
+         * 역의 평균 불만도를 반환합니다.
       * void InitializeCurrentLaneStatics();
+         * 현재 노선 통계를 초기화합니다.
       * void UpdateUsingConnector();
+         * BridgeTunnel Item 사용 횟수를 반영합니다.
 
 
 ***
