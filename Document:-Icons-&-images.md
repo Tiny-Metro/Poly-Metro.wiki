@@ -10,11 +10,11 @@
 |![Launch_Portrait](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/fa4f918f-6851-472b-b438-33d19b307700)|
 |:-:|
 |Launch Landscape|
-|![Download Background Vertical Image](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/de4ff3e8-acac-4261-b83c-1d479eb8197e)|
+|![Launch_Portrait(1)](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/39c58565-8754-420c-93ef-318d791e92eb)|
 |Download Background Horizontal Image|
 |![Launch_Portrait_1](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/ee166ecf-f557-4ba7-9862-b385df1baff9)|
 |Launch Portrait|
-|![Download Background Horizontal Image](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/c988359a-19ac-46dc-a08f-a77892ab3c10)|
+|![Launch_Portrait_1 (2)](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/7c91a038-0049-4796-b008-efc8f6ec4462)|
 |Download Background Vertical Image|
 
 # Gameplay Image
