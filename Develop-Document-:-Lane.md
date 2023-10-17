@@ -192,110 +192,17 @@ ChangeLaneAppearance는 새로운 경로를 LaneArray에 덮어쓰고, Spline을
       * virtual void PopHandle(bool isUp) override;
       * void OnOtherLanePopHandleCalled(bool isUp);
 
-* 2
-   * Property
-      * TArray<FLanePoint> LaneArray;
-      * UClass* TrainClass = nullptr;
-      * USplineComponent* LaneSpline;
-      * USplineComponent* ReverseSpline;
-      * 
-   * Function
-      * 
-      * 
-	
-
-* 3
+* Lane Information
    * Property
       * int32 LaneId;
-      * TArray<UMaterial*> LaneMaterial;
-      * FString LaneDefaultMaterialPath;
-      * FString LanedHandleMeshPath
-      * TArray<UMaterial*> RemoveLaneMaterial;
-      * TArray<FString> RemoveLanePath
       * bool IsCircularLine = false;
-      * bool AlreadyDeleted = false;
-      * FTimerHandle SpawnTrainCheckTimer;
-      * bool IsStartHandleEditing = false;
-      * bool IsEndHandleEditing = false;
-      *
-      *
-      *
-      *
-
-   * Function
-      * 
-      * 
-      * 
-      * 
-      * 
-      * 
-* Lane Base Element
-   * Property
-      * 
-      * 
-      * 
-   * Function
-      * 
-      * 
-      * 
-      * 
-      * 
-      * 
-
-
-	
-* 4
-   * Property
-      * 
-      * 
-      * 
+      * TArray<class AStation*> StationPoint;
+      * TArray<FLanePoint> LaneArray;
    * Function
       * int32 GetLaneId() const;
       * void SetLaneId(int _LaneId);
-      * void InitLaneMaterial(TArray<UMaterial*> Materials);
       * bool GetIsCircularLine() const;
       * void SetIsCircularLine(bool _Circular);
-      * FLanePoint GetNearestLanePoint(FVector Location);
-      * LaneDirection GetLaneShape(FVector Location);
-      * bool GetAlreadyDeleted() const;
-      * void SetAlreadyDeleted(bool _Delete);
-      * void StopHandleEditing();
-      *
-      *
-      *
-      *
-      *
-
-	
-
-* 5
-   * Property
-      * TArray<class AStation * > StationPoint;
-      * TArray<FLanePoint> tmpLaneArray0;
-      * TArray<FLanePoint> tmpLaneArray1; 
-      * FLanePoint TmpLanePoint0;
-      * FLanePoint TmpLanePoint1;
-      * 
-      * 
-      * 
-      * 
-      * 
-      * 
-   * Function
-      * void CheckStationPoint();
-      * void SetBendingPoint();
-      * bool FindBendingPoint(FIntPoint& TargetPoint,FIntPoint PointStart, FIntPoint PointEnd);
-      * void FillLanePoint();
-      * void LaneCreating();
-         * virtual void LaneCreating_Implementation();
-      * void InitializeNewLane();
-	 * virtual void InitializeNewLane_Implementation();
-      * void RemoveLane();
-	 * virtual void RemoveLane_Implementation();
-      * void ExtendLane(class AStation* Station);
-	 * virtual void ExtendLane_Implementation(class AStation* Station);
-      * 
-
 
 * Delay Removing
    * Property
@@ -322,30 +229,116 @@ ChangeLaneAppearance는 새로운 경로를 LaneArray에 덮어쓰고, Spline을
       * void MarkLaneToClear();
 	
 * Train Related
-   * Property
-      * 
-      * 
-      * 
    * Function
       * FIntPoint GetNextLocation(class ATrainTemplate* Train, FIntPoint CurLocation, TrainDirection Direction);
       * TrainDirection SetDirectionInit(class AStation* Station, FIntPoint CurLocation) const;
       * void SpawnTrain();
       * AStation* GetNextStation(AStation* CurrStation, TrainDirection Direction);
 
+* Change Appearance
+   * Property
+      * int32 PressedCount =0;
+   * Function
+      * void ChangeLaneAppearance(TArray<FLanePoint> AddLaneArray, int32 StartIndex, int32 EndIndex);
+      * void DoubleTapEvent(USplineMeshComponent* ClickedMesh);
+      * void CheckIsChangableLaneAppearance(TArray<AStation*> TargetStations);
+      * void CheckDoubleTap(ETouchIndex::Type FingerIndex, UPrimitiveComponent* TouchedComponent);
+      * void CheckDoubleClick(UPrimitiveComponent* TouchedComponent, FKey ButtonPressed);
+      * void InitPressedCountDelay(ETouchIndex::Type FingerIndex, UPrimitiveComponent* TouchedComponent);
+      * void InitPressedCountDelayWithClick(UPrimitiveComponent* TouchedComponent, FKey ButtonReleased);
+      * TArray<AStation*> GetConnectedStations(USplineMeshComponent* ClickedMesh);
+
+* Delay Changing Appearance
+   * Property
+      * TArray<AStation*> ChangeAppearanceStations;
+      * TArray<TArray<FIntPoint>> CurTunnelArea;
+      * TArray<TArray<FIntPoint>> CurBridgeArea;
+      * TArray<FLanePoint> NewLaneArray;
+      * int32 StartLaneArrayIndex;
+      * int32 EndLaneArrayIndex;
+      * bool AppearanceWillBeChanged = false;
+   * Function
+      * void InitDelayChangeAppearanceValues();
+      * bool CheckTrainsByDestinationForChangeAppearance(const TArray <class AStation*>& Stations);
+
+* Save & Load
+   * Property
+      * bool HasSaveFile = false;
+   * Function
+      * void Save();
+      * bool Load();
+      * void SpawnLaneMesh();
+      * void SetHasSaveFile(bool hasSave);
+
+* Statistics
+   * Function
+      * void SubTotalLaneCount();
+      * void AddTotalModifyAndDeleteCount();
+      * void AddModifyAndReduceCountInEachLane();
+      * void AddServiceStationCount(int32 Num);
+      * void SubServiceStationCount(int32 Num);
+      * float GetStationComplainAverage();
+      * void InitializeCurrentLaneStatics();
+      * void UpdateUsingConnector();
+
+
+***
+
+* 2
+   * Property
+      * UClass* TrainClass = nullptr;
+      * USplineComponent* LaneSpline;
+      * USplineComponent* ReverseSpline;
+
+* 3
+   * Property
+      * TArray<UMaterial*> LaneMaterial;
+      * FString LaneDefaultMaterialPath;
+      * FString LanedHandleMeshPath
+      * TArray<UMaterial*> RemoveLaneMaterial;
+      * TArray<FString> RemoveLanePath
+      * bool AlreadyDeleted = false;
+      * FTimerHandle SpawnTrainCheckTimer;
+      * bool IsStartHandleEditing = false;
+      * bool IsEndHandleEditing = false;
+	
+* 4
+   * Function
+      * void InitLaneMaterial(TArray<UMaterial*> Materials);
+      * FLanePoint GetNearestLanePoint(FVector Location);
+      * LaneDirection GetLaneShape(FVector Location);
+      * bool GetAlreadyDeleted() const;
+      * void SetAlreadyDeleted(bool _Delete);
+      * void StopHandleEditing();
+
+* 5
+
+   * Function
+      * void CheckStationPoint();
+      * void SetBendingPoint();
+      * bool FindBendingPoint(FIntPoint& TargetPoint,FIntPoint PointStart, FIntPoint PointEnd);
+      * void FillLanePoint();
+      * void LaneCreating();
+         * virtual void LaneCreating_Implementation();
+      * void InitializeNewLane();
+	 * virtual void InitializeNewLane_Implementation();
+      * void RemoveLane();
+	 * virtual void RemoveLane_Implementation();
+      * void ExtendLane(class AStation* Station);
+	 * virtual void ExtendLane_Implementation(class AStation* Station);
 
 * 9
    * Function
       * void SetGridLaneStructure();
       * void AddAdjListDistance(AStation* First, AStation* Second);
       * FIntPoint GetWorldCoordinationByStationPointIndex(int32 Index);
-   
-	
+
 * 10
    * Property
       * TArray<FIntPoint> PointArray;
-
    * Function
       * void SetLaneArray(const TArray<class AStation*>& NewStationPoint);
+
 * 11
    * Function
       * bool HasBendingPoint(FIntPoint CurrentStation, FIntPoint NextStation);
@@ -354,14 +347,6 @@ ChangeLaneAppearance는 새로운 경로를 LaneArray에 덮어쓰고, Spline을
       * TArray<FIntPoint> GeneratePath(const FIntPoint& Start, const FIntPoint& End);
       * void AddLanePoint(const FIntPoint& Point, bool IsStation, bool IsBendingPoint, TArray<FLanePoint>& TargetArray);
       * void AddLanePoint(const FIntPoint& Point, bool IsStation, bool IsBendingPoint, TArray<FLanePoint>& TargetArray, int32 LanePosition);
-
-	
-
-	
-
-	
-
-	
 	
 * 12
    * Property
@@ -378,24 +363,17 @@ ChangeLaneAppearance는 새로운 경로를 LaneArray에 덮어쓰고, Spline을
    * Property
       * UMaterialInterface* MeshMaterial;
       * UMaterialInterface* RemoveMeshMaterial;
-      * 
    * Function
       * void SetMeshMaterial();
       * void ChangeRemoveMaterialAtIndex(int32 Index);
       * void SetSplineMeshes();
+
 * 14
    * Property
       * UStaticMesh* LaneMesh;
       * UStaticMesh* ThroughMesh;
       * UStaticMeshComponent* StartHandle;
       * UStaticMeshComponent* EndHandle;
-      * 
-      * 
-      * 
-      * 
-      * 
-
-      * 
    * Function
       * void InitHandles();
       * void SetHandleMaterial();
@@ -406,40 +384,8 @@ ChangeLaneAppearance는 새로운 경로를 LaneArray에 덮어쓰고, Spline을
       * void RemoveLaneFromEnd(int32 Index, int32 ExStationNum);
       * void ExtendStart(AStation* NewStation);
       * void ExtendEnd(AStation* NewStation);
-* Change Appearance
-   * Property
-      * int32 PressedCount =0;
-      * 
-      * 
-   * Function
-      * void ChangeLaneAppearance(TArray<FLanePoint> AddLaneArray, int32 StartIndex, int32 EndIndex);
-      * void DoubleTapEvent(USplineMeshComponent* ClickedMesh);
-      * void CheckIsChangableLaneAppearance(TArray<AStation*> TargetStations);
-      * void CheckDoubleTap(ETouchIndex::Type FingerIndex, UPrimitiveComponent* TouchedComponent);
-      * void CheckDoubleClick(UPrimitiveComponent* TouchedComponent, FKey ButtonPressed);
-      * void InitPressedCountDelay(ETouchIndex::Type FingerIndex, UPrimitiveComponent* TouchedComponent);
-      * void InitPressedCountDelayWithClick(UPrimitiveComponent* TouchedComponent, FKey ButtonReleased);
-      * TArray<AStation*> GetConnectedStations(USplineMeshComponent* ClickedMesh);
-      *
-* Delay Changing Appearance
-   * Property
-      * TArray<AStation*> ChangeAppearanceStations;
-      * TArray<TArray<FIntPoint>> CurTunnelArea;
-      * TArray<TArray<FIntPoint>> CurBridgeArea;
-      * TArray<FLanePoint> NewLaneArray;
-      * int32 StartLaneArrayIndex;
-      * int32 EndLaneArrayIndex;
-      * bool AppearanceWillBeChanged = false;
-   * Function
-      * void InitDelayChangeAppearanceValues();
-      * bool CheckTrainsByDestinationForChangeAppearance(const TArray <class AStation*>& Stations);
 
-	
 * 17
-   * Property
-      * 
-      * 
-      * 
    * Function
       * bool IsStationsValid(const TArray<class AStation*>& NewStationPoint);
       * void DisconnectBT(TArray<TArray<FIntPoint>> Area, GridType Type);
@@ -451,10 +397,6 @@ ChangeLaneAppearance는 새로운 경로를 LaneArray에 덮어쓰고, Spline을
       * int32 GetRequiredConnector(TArray<TArray<FIntPoint>>& AreaArray, GridType type);
       * ConnectorType GetConnectorType(GridType Type);
 * 18
-   * Property
-      * 
-      * 
-      * 
    * Function
       * TArray<FLanePoint> GetLanePath(AStation* StartStation, AStation* EndStation);
       * TArray<FLanePoint> GetLanePathByPoint(FIntPoint StartStation, FIntPoint EndStation);
@@ -471,75 +413,14 @@ ChangeLaneAppearance는 새로운 경로를 LaneArray에 덮어쓰고, Spline을
       * void GetLaneArray(const TArray<class AStation*>& NewStationPoint, TArray<FLanePoint>& PreLaneArray);
 	
 * 19
-   * Property
-      * 
-      * 
-      * 
    * Function
       * bool CheckExtendable(FIntPoint StartingStationCoordinate, FIntPoint AddedStationCoordinate);
-      * void InitLaneSpline();
-      * 
-      * 
-      * 
-      * 
-	
-	
-* Save & Load
+      * void InitLaneSpline();	
+
+* 22 
    * Property
-      * bool HasSaveFile = false;
-   * Function
-      * void Save();
-      * bool Load();
-      * void SpawnLaneMesh();
-      * void SetHasSaveFile(bool hasSave);
+      * int32 UsingBridgeCount;
+      * int32 UsingTunnelCount; 
 	
-* 21
-   * Property
-      * 
-      * 
-      * 
-   * Function
-      * void SubTotalLaneCount();
-      * void AddTotalModifyAndDeleteCount();
-      * void AddModifyAndReduceCountInEachLane();
-      * void AddServiceStationCount(int32 Num)
-      * void SubServiceStationCount(int32 Num);
-      * float GetStationComplainAverage();
-      * 
-      * 
-      * 
-      * 
-      * 
-protected: //Statistics
-	UFUNCTION(BlueprintCallable)
-	
-
-	UFUNCTION(BlueprintCallable)
-	
-
-	UFUNCTION(BlueprintCallable)
-	
-
-	UFUNCTION(BlueprintCallable)
-	;
-
-	UFUNCTION(BlueprintCallable)
-	
-
-	UFUNCTION(BlueprintCallable)
-	
-
-	
-	UFUNCTION(BlueprintCallable) // Lane Deleted
-	void InitializeCurrentLaneStatics();
-
-	UFUNCTION(BlueprintCallable)
-	void UpdateUsingConnector();
-
-	UPROPERTY(BluePrintReadWrite, EditAnyWhere)
-	int32 UsingBridgeCount;
-
-	UPROPERTY(BluePrintReadWrite, EditAnyWhere)
-	int32 UsingTunnelCount;
 
 
