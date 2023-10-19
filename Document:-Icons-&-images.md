@@ -6,6 +6,12 @@
 
 * MDPI Icon = Icon
 
+* Original Icon
+
+|![PolyMetro_icon](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/ec4a4f0a-935d-4985-a37f-9c2f41e77e34)|
+|:-:|
+|1920*1920|
+
 # Images
 |![Launch_Portrait](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/fa4f918f-6851-472b-b438-33d19b307700)|
 |:-:|
