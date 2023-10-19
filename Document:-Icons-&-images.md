@@ -1,27 +1,17 @@
 # Icons
-|![LDPI](https://github.com/Tiny-Metro/Tiny-Metro/assets/46642837/44fbd922-a16e-46b1-9748-72eba8e8804a)|![MDPI](https://github.com/Tiny-Metro/Tiny-Metro/assets/46642837/42167d34-0250-4b35-99d4-9ea4bdaa0bf4)|![HDPI](https://github.com/Tiny-Metro/Tiny-Metro/assets/46642837/4f21e460-87e2-406d-aea1-b195e074a694)|![XHDPI](https://github.com/Tiny-Metro/Tiny-Metro/assets/46642837/623de545-7e59-43ea-a091-620aa0be551e)|
-|:-:|:-:|:-:|:-:|
-|LDPI|MDPI|HDPI|XHDPI|
-|36*36|48*48|72*72|96*96|
+|![LDPI](https://github.com/Tiny-Metro/Tiny-Metro/assets/46642837/44fbd922-a16e-46b1-9748-72eba8e8804a)|![MDPI](https://github.com/Tiny-Metro/Tiny-Metro/assets/46642837/42167d34-0250-4b35-99d4-9ea4bdaa0bf4)|![HDPI](https://github.com/Tiny-Metro/Tiny-Metro/assets/46642837/4f21e460-87e2-406d-aea1-b195e074a694)|![XHDPI](https://github.com/Tiny-Metro/Tiny-Metro/assets/46642837/623de545-7e59-43ea-a091-620aa0be551e)|<img src = "https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/ec4a4f0a-935d-4985-a37f-9c2f41e77e34" width="15%" height="15%">|
+|:-:|:-:|:-:|:-:|:-:|
+|LDPI|MDPI|HDPI|XHDPI|Original|
+|36*36|48*48|72*72|96*96|1920*1920|
 
 * MDPI Icon = Icon
 
-* Original Icon
-
-|![PolyMetro_icon](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/ec4a4f0a-935d-4985-a37f-9c2f41e77e34)|
-|:-:|
-|1920*1920|
-
 # Images
-|![Launch_Portrait](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/fa4f918f-6851-472b-b438-33d19b307700)|
-|:-:|
-|Launch Landscape|
-|![Launch_Portrait(1)](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/39c58565-8754-420c-93ef-318d791e92eb)|
-|Download Background Horizontal Image|
-|![Launch_Portrait_1](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/ee166ecf-f557-4ba7-9862-b385df1baff9)|
-|Launch Portrait|
-|![Launch_Portrait_1 (2)](https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/7c91a038-0049-4796-b008-efc8f6ec4462)|
-|Download Background Vertical Image|
+|<img src = "https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/fa4f918f-6851-472b-b438-33d19b307700" width="100%" height="100%">|<img src = "https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/39c58565-8754-420c-93ef-318d791e92eb" width="100%" height="100%">|
+|:-:|:-:|
+|Launch Landscape|Download Background Horizontal Image|
+|<img src = "https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/ee166ecf-f557-4ba7-9862-b385df1baff9" width="50%" height="50%">|<img src = "https://github.com/Tiny-Metro/Poly-Metro/assets/46642837/7c91a038-0049-4796-b008-efc8f6ec4462" width="50%" height="50%">|
+|Launch Portrait|Download Background Vertical Image|
 
 # Gameplay Image
 |||
